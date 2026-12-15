@@ -1,0 +1,163 @@
+{
+  "inputs": [
+    "capacitance_uF",
+    "rated_DC_voltage_V"
+  ],
+  "stored_energy_definition": "0.5 * capacitance_uF * 1e-6 * rated_DC_voltage_V**2, in J",
+  "method": "linear volume vs energy, then linear mass vs reference volume, with nonnegative slopes and unconstrained intercepts, fitted on training folds and evaluated with predicted volume",
+  "scope": "exploratory development folds; no slim-line or TDK evaluation",
+  "grouping": {
+    "electrical_specifications": {
+      "groups": 228,
+      "folds": [
+        {
+          "fold": 1,
+          "train_rows": 267,
+          "test_rows": 67,
+          "volume_intercept_cm3": 13.910418428897565,
+          "volume_slope_cm3_per_J": 5.185095724366584,
+          "mass_intercept_g": 3.8678515418811017,
+          "mass_slope_g_per_cm3": 0.9978047116116412
+        },
+        {
+          "fold": 2,
+          "train_rows": 267,
+          "test_rows": 67,
+          "volume_intercept_cm3": 13.595077380026147,
+          "volume_slope_cm3_per_J": 5.30257367713432,
+          "mass_intercept_g": 0.6387492835567912,
+          "mass_slope_g_per_cm3": 1.0729250313918037
+        },
+        {
+          "fold": 3,
+          "train_rows": 267,
+          "test_rows": 67,
+          "volume_intercept_cm3": 15.353347425752986,
+          "volume_slope_cm3_per_J": 5.0100609118735004,
+          "mass_intercept_g": 2.465509335361368,
+          "mass_slope_g_per_cm3": 1.03394646374949
+        },
+        {
+          "fold": 4,
+          "train_rows": 267,
+          "test_rows": 67,
+          "volume_intercept_cm3": 15.11977427726567,
+          "volume_slope_cm3_per_J": 5.077578886826607,
+          "mass_intercept_g": 4.298819546048712,
+          "mass_slope_g_per_cm3": 0.9982827811251948
+        },
+        {
+          "fold": 5,
+          "train_rows": 268,
+          "test_rows": 66,
+          "volume_intercept_cm3": 13.893791869029279,
+          "volume_slope_cm3_per_J": 5.2323302443105675,
+          "mass_intercept_g": 1.2177205824787336,
+          "mass_slope_g_per_cm3": 1.0606184551652509
+        }
+      ],
+      "pooled_out_of_fold_metrics": {
+        "mass_g": {
+          "energy_density_baseline": {
+            "mae": 15.756372073894648,
+            "median_absolute_percentage_error": 25.620709495216037,
+            "p90_absolute_percentage_error": 115.94369762130805
+          },
+          "power_law_benchmark": {
+            "mae": 10.957408385616075,
+            "median_absolute_percentage_error": 15.085589478773276,
+            "p90_absolute_percentage_error": 37.20288077234331
+          }
+        },
+        "body_volume_cm3": {
+          "energy_density_baseline": {
+            "mae": 11.757221060496658,
+            "median_absolute_percentage_error": 20.55695579978043,
+            "p90_absolute_percentage_error": 101.32834872627076
+          },
+          "power_law_benchmark": {
+            "mae": 8.26263324039241,
+            "median_absolute_percentage_error": 12.409804089619891,
+            "p90_absolute_percentage_error": 29.956711574031363
+          }
+        }
+      }
+    },
+    "body_dimensions": {
+      "groups": 18,
+      "folds": [
+        {
+          "fold": 1,
+          "train_rows": 270,
+          "test_rows": 64,
+          "volume_intercept_cm3": 15.851466310396987,
+          "volume_slope_cm3_per_J": 5.124371021692299,
+          "mass_intercept_g": 3.0793560403053277,
+          "mass_slope_g_per_cm3": 1.0304454708401114
+        },
+        {
+          "fold": 2,
+          "train_rows": 264,
+          "test_rows": 70,
+          "volume_intercept_cm3": 13.183900898432682,
+          "volume_slope_cm3_per_J": 5.1572904454217685,
+          "mass_intercept_g": 2.7700622273220645,
+          "mass_slope_g_per_cm3": 1.0324166980549319
+        },
+        {
+          "fold": 3,
+          "train_rows": 271,
+          "test_rows": 63,
+          "volume_intercept_cm3": 13.908296325507166,
+          "volume_slope_cm3_per_J": 5.162340303360609,
+          "mass_intercept_g": 2.214593552956188,
+          "mass_slope_g_per_cm3": 1.0329179328062725
+        },
+        {
+          "fold": 4,
+          "train_rows": 265,
+          "test_rows": 69,
+          "volume_intercept_cm3": 15.184002551152254,
+          "volume_slope_cm3_per_J": 5.140127883854568,
+          "mass_intercept_g": 2.5970377514774086,
+          "mass_slope_g_per_cm3": 1.0196725387475354
+        },
+        {
+          "fold": 5,
+          "train_rows": 266,
+          "test_rows": 68,
+          "volume_intercept_cm3": 13.3331340215572,
+          "volume_slope_cm3_per_J": 5.302758821320325,
+          "mass_intercept_g": -0.011343966039213171,
+          "mass_slope_g_per_cm3": 1.0887402401762996
+        }
+      ],
+      "pooled_out_of_fold_metrics": {
+        "mass_g": {
+          "energy_density_baseline": {
+            "mae": 15.36063384080287,
+            "median_absolute_percentage_error": 27.448734624333387,
+            "p90_absolute_percentage_error": 100.800193961627
+          },
+          "power_law_benchmark": {
+            "mae": 10.903683811927438,
+            "median_absolute_percentage_error": 14.825517854102516,
+            "p90_absolute_percentage_error": 38.085197089373324
+          }
+        },
+        "body_volume_cm3": {
+          "energy_density_baseline": {
+            "mae": 11.976651898914952,
+            "median_absolute_percentage_error": 22.25476358949124,
+            "p90_absolute_percentage_error": 85.22104433290116
+          },
+          "power_law_benchmark": {
+            "mae": 8.336360236371194,
+            "median_absolute_percentage_error": 12.633846633275606,
+            "p90_absolute_percentage_error": 30.051865932410664
+          }
+        }
+      }
+    }
+  }
+}

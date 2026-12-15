@@ -1,0 +1,2075 @@
+{
+  "families": {
+    "Vishay MKP1848C": {
+      "manufacturer": "Vishay",
+      "group": "G1",
+      "level": 0,
+      "rows": 180
+    },
+    "TDK B3277 D/E/G/J": {
+      "manufacturer": "TDK",
+      "group": "G1",
+      "level": 1,
+      "rows": 80
+    },
+    "TDK B3277 X/Y/Z": {
+      "manufacturer": "TDK",
+      "group": "G1",
+      "level": 1,
+      "rows": 89
+    },
+    "Vishay MKP1848": {
+      "manufacturer": "Vishay",
+      "group": "G2",
+      "level": 2,
+      "rows": 148
+    },
+    "TDK B3277 H/M": {
+      "manufacturer": "TDK",
+      "group": "G2",
+      "level": 2,
+      "rows": 197
+    },
+    "Vishay MKP1848S": {
+      "manufacturer": "Vishay",
+      "group": "G3",
+      "level": 3,
+      "rows": 49
+    },
+    "TDK B3277 T": {
+      "manufacturer": "TDK",
+      "group": "G3",
+      "level": 3,
+      "rows": 6
+    },
+    "TDK B3277 P": {
+      "manufacturer": "TDK",
+      "group": "G4",
+      "level": 4,
+      "rows": 41
+    },
+    "TDK B3267": {
+      "manufacturer": "TDK",
+      "group": "G5",
+      "level": 5,
+      "rows": 96
+    }
+  },
+  "groups": {
+    "G1": "Standard industrial DC-link (85 degC rated, compact)",
+    "G2": "Ruggedized DC-link (AEC-Q200 / humidity THB)",
+    "G3": "Low-profile / slim DC-link",
+    "G4": "High-temperature automotive DC-link (105-125 degC)",
+    "G5": "Older-generation DC-link"
+  },
+  "progressive": [
+    {
+      "trained_on_levels": "0..0",
+      "families": [
+        "Vishay MKP1848C"
+      ],
+      "in_pool_cv": {
+        "families": {
+          "Vishay MKP1848C": {
+            "volume": {
+              "n": 180,
+              "mae": 6.205004236900363,
+              "median_ape_pct": 9.08617846670465,
+              "p90_ape_pct": 24.86940040496317,
+              "max_ape_pct": 49.39403638619089,
+              "median_signed_pct": -0.4047336033711435
+            },
+            "mass": {
+              "n": 180,
+              "mae": 9.258870934590702,
+              "median_ape_pct": 13.701005932970697,
+              "p90_ape_pct": 29.101948388988724,
+              "max_ape_pct": 53.215528971543726,
+              "median_signed_pct": -3.225169283027929
+            }
+          }
+        },
+        "pooled": {
+          "volume_median_ape_pct_median_over_families": 9.08617846670465,
+          "mass_median_ape_pct_median_over_families": 13.701005932970697,
+          "volume_p90_ape_pct_median_over_families": 24.86940040496317,
+          "mass_p90_ape_pct_median_over_families": 29.101948388988724
+        }
+      },
+      "parameters": {
+        "v_star_V": 348.04187481249704,
+        "alpha": 9.888828297975016,
+        "beta_mm": 5.8001407314682165,
+        "density": 1.0247581591410417
+      },
+      "next_level": {
+        "families": {
+          "TDK B3277 D/E/G/J": {
+            "volume": {
+              "n": 80,
+              "mae": 16.109125638731484,
+              "median_ape_pct": 11.912473702780074,
+              "p90_ape_pct": 22.308554494762298,
+              "max_ape_pct": 37.38208988466096,
+              "median_signed_pct": -10.634185875918506
+            },
+            "mass": {
+              "n": 80,
+              "mae": 25.393275134909004,
+              "median_ape_pct": 19.29891133707176,
+              "p90_ape_pct": 32.552430429961504,
+              "max_ape_pct": 37.26662710722698,
+              "median_signed_pct": -19.29891133707176
+            }
+          },
+          "TDK B3277 X/Y/Z": {
+            "volume": {
+              "n": 89,
+              "mae": 2.92645743116986,
+              "median_ape_pct": 8.591468778548455,
+              "p90_ape_pct": 21.119037375464,
+              "max_ape_pct": 35.38981785809366,
+              "median_signed_pct": 5.623631767491477
+            },
+            "mass": {
+              "n": 89,
+              "mae": 4.488985160434734,
+              "median_ape_pct": 11.7704078415647,
+              "p90_ape_pct": 27.425159085751353,
+              "max_ape_pct": 40.18175095074987,
+              "median_signed_pct": -10.80075276282132
+            }
+          }
+        },
+        "pooled": {
+          "volume_median_ape_pct_median_over_families": 10.251971240664265,
+          "mass_median_ape_pct_median_over_families": 15.534659589318231,
+          "volume_p90_ape_pct_median_over_families": 21.713795935113147,
+          "mass_p90_ape_pct_median_over_families": 29.98879475785643
+        }
+      },
+      "all_later_levels": {
+        "families": {
+          "Vishay MKP1848": {
+            "volume": {
+              "n": 148,
+              "mae": 8.035973428931602,
+              "median_ape_pct": 13.332257885632284,
+              "p90_ape_pct": 31.018362761354943,
+              "max_ape_pct": 50.248077384511255,
+              "median_signed_pct": -13.233207433212318
+            },
+            "mass": {
+              "n": 148,
+              "mae": 11.110755466602843,
+              "median_ape_pct": 18.298104461514882,
+              "p90_ape_pct": 35.40736258583669,
+              "max_ape_pct": 57.65317314932227,
+              "median_signed_pct": -17.51783827292665
+            }
+          },
+          "Vishay MKP1848S": {
+            "volume": {
+              "n": 49,
+              "mae": 3.1553224106502933,
+              "median_ape_pct": 6.56083935612608,
+              "p90_ape_pct": 16.07376471992092,
+              "max_ape_pct": 31.138747941830562,
+              "median_signed_pct": -1.521214898081169
+            },
+            "mass": {
+              "n": 49,
+              "mae": 7.279091794940572,
+              "median_ape_pct": 30.52341337530625,
+              "p90_ape_pct": 46.42908787303906,
+              "max_ape_pct": 53.6097531137295,
+              "median_signed_pct": 30.523413375306262
+            }
+          },
+          "TDK B3277 P": {
+            "volume": {
+              "n": 41,
+              "mae": 11.983451602655299,
+              "median_ape_pct": 31.126777382557137,
+              "p90_ape_pct": 39.93012687249418,
+              "max_ape_pct": 42.206049710166134,
+              "median_signed_pct": -31.126777382557137
+            },
+            "mass": {
+              "n": 41,
+              "mae": 17.839930544072182,
+              "median_ape_pct": 42.45132108426496,
+              "p90_ape_pct": 49.88551797174337,
+              "max_ape_pct": 52.81648851751726,
+              "median_signed_pct": -42.45132108426496
+            }
+          },
+          "TDK B3267": {
+            "volume": {
+              "n": 96,
+              "mae": 49.42237553847155,
+              "median_ape_pct": 58.67013256520621,
+              "p90_ape_pct": 65.50536640149677,
+              "max_ape_pct": 70.62985730165839,
+              "median_signed_pct": -58.67013256520621
+            },
+            "mass": {
+              "n": 96,
+              "mae": 58.40869321518992,
+              "median_ape_pct": 63.65923009465813,
+              "p90_ape_pct": 68.02112523801442,
+              "max_ape_pct": 72.09647473262105,
+              "median_signed_pct": -63.65923009465813
+            }
+          },
+          "TDK B3277 D/E/G/J": {
+            "volume": {
+              "n": 80,
+              "mae": 16.109125638731484,
+              "median_ape_pct": 11.912473702780074,
+              "p90_ape_pct": 22.308554494762298,
+              "max_ape_pct": 37.38208988466096,
+              "median_signed_pct": -10.634185875918506
+            },
+            "mass": {
+              "n": 80,
+              "mae": 25.393275134909004,
+              "median_ape_pct": 19.29891133707176,
+              "p90_ape_pct": 32.552430429961504,
+              "max_ape_pct": 37.26662710722698,
+              "median_signed_pct": -19.29891133707176
+            }
+          },
+          "TDK B3277 T": {
+            "volume": {
+              "n": 6,
+              "mae": 8.070150832409158,
+              "median_ape_pct": 12.01492400539013,
+              "p90_ape_pct": 20.036993772875167,
+              "max_ape_pct": 20.716984880374888,
+              "median_signed_pct": -12.014924005390132
+            },
+            "mass": {
+              "n": 6,
+              "mae": 8.460803747580734,
+              "median_ape_pct": 12.2902031096409,
+              "p90_ape_pct": 20.28717420948411,
+              "max_ape_pct": 20.965037827283385,
+              "median_signed_pct": -12.290203109640906
+            }
+          },
+          "TDK B3277 H/M": {
+            "volume": {
+              "n": 197,
+              "mae": 10.041735995225288,
+              "median_ape_pct": 19.415168278424787,
+              "p90_ape_pct": 38.833659596484644,
+              "max_ape_pct": 46.84529175943466,
+              "median_signed_pct": -19.415168278424787
+            },
+            "mass": {
+              "n": 197,
+              "mae": 15.899614078649007,
+              "median_ape_pct": 34.14059476516441,
+              "p90_ape_pct": 50.20852186125221,
+              "max_ape_pct": 57.53326416666326,
+              "median_signed_pct": -34.14059476516441
+            }
+          },
+          "TDK B3277 X/Y/Z": {
+            "volume": {
+              "n": 89,
+              "mae": 2.92645743116986,
+              "median_ape_pct": 8.591468778548455,
+              "p90_ape_pct": 21.119037375464,
+              "max_ape_pct": 35.38981785809366,
+              "median_signed_pct": 5.623631767491477
+            },
+            "mass": {
+              "n": 89,
+              "mae": 4.488985160434734,
+              "median_ape_pct": 11.7704078415647,
+              "p90_ape_pct": 27.425159085751353,
+              "max_ape_pct": 40.18175095074987,
+              "median_signed_pct": -10.80075276282132
+            }
+          }
+        },
+        "pooled": {
+          "volume_median_ape_pct_median_over_families": 12.673590945511208,
+          "mass_median_ape_pct_median_over_families": 24.911162356189006,
+          "volume_p90_ape_pct_median_over_families": 26.66345862805862,
+          "mass_p90_ape_pct_median_over_families": 40.91822522943787
+        }
+      }
+    },
+    {
+      "trained_on_levels": "0..1",
+      "families": [
+        "TDK B3277 D/E/G/J",
+        "TDK B3277 X/Y/Z",
+        "Vishay MKP1848C"
+      ],
+      "in_pool_cv": {
+        "families": {
+          "Vishay MKP1848C": {
+            "volume": {
+              "n": 180,
+              "mae": 6.6089996419942105,
+              "median_ape_pct": 10.703725622346264,
+              "p90_ape_pct": 27.607215284884173,
+              "max_ape_pct": 56.957093051487675,
+              "median_signed_pct": 1.2283234670548593
+            },
+            "mass": {
+              "n": 180,
+              "mae": 9.511035192711091,
+              "median_ape_pct": 14.61661774024186,
+              "p90_ape_pct": 34.66974054185866,
+              "max_ape_pct": 62.2796642779754,
+              "median_signed_pct": 4.422576785663567
+            }
+          },
+          "TDK B3277 D/E/G/J": {
+            "volume": {
+              "n": 80,
+              "mae": 11.826972692689955,
+              "median_ape_pct": 8.585281053968735,
+              "p90_ape_pct": 18.157656849059606,
+              "max_ape_pct": 36.507280561675614,
+              "median_signed_pct": -6.789699893028472
+            },
+            "mass": {
+              "n": 80,
+              "mae": 14.486339279859795,
+              "median_ape_pct": 11.401996566805863,
+              "p90_ape_pct": 24.322232221792014,
+              "max_ape_pct": 36.871247589741465,
+              "median_signed_pct": -10.953764440851238
+            }
+          },
+          "TDK B3277 X/Y/Z": {
+            "volume": {
+              "n": 89,
+              "mae": 3.1003462234178043,
+              "median_ape_pct": 8.225742929954416,
+              "p90_ape_pct": 20.35469211835384,
+              "max_ape_pct": 31.212957141099405,
+              "median_signed_pct": 7.642103436514747
+            },
+            "mass": {
+              "n": 89,
+              "mae": 4.437319709755095,
+              "median_ape_pct": 10.788208470244918,
+              "p90_ape_pct": 25.834805412338373,
+              "max_ape_pct": 34.55554145356517,
+              "median_signed_pct": -1.495785998933763
+            }
+          }
+        },
+        "pooled": {
+          "volume_median_ape_pct_median_over_families": 8.585281053968735,
+          "mass_median_ape_pct_median_over_families": 11.401996566805863,
+          "volume_p90_ape_pct_median_over_families": 20.35469211835384,
+          "mass_p90_ape_pct_median_over_families": 25.834805412338373
+        }
+      },
+      "parameters": {
+        "v_star_V": 277.8990988746275,
+        "alpha": 10.933461287573573,
+        "beta_mm": 4.41319867861691,
+        "density": 1.1049508628512794
+      },
+      "next_level": {
+        "families": {
+          "Vishay MKP1848": {
+            "volume": {
+              "n": 148,
+              "mae": 7.158049158955401,
+              "median_ape_pct": 13.179361207346558,
+              "p90_ape_pct": 33.17259471264406,
+              "max_ape_pct": 57.38895190162814,
+              "median_signed_pct": -13.179361207346558
+            },
+            "mass": {
+              "n": 148,
+              "mae": 8.612757494711339,
+              "median_ape_pct": 13.406327149031029,
+              "p90_ape_pct": 31.8892668210902,
+              "max_ape_pct": 57.964251623830684,
+              "median_signed_pct": -10.10314045059799
+            }
+          },
+          "TDK B3277 H/M": {
+            "volume": {
+              "n": 197,
+              "mae": 9.01647728496211,
+              "median_ape_pct": 19.196564538947243,
+              "p90_ape_pct": 37.3499713420002,
+              "max_ape_pct": 48.770522371076694,
+              "median_signed_pct": -19.196564538947236
+            },
+            "mass": {
+              "n": 197,
+              "mae": 12.407721377025446,
+              "median_ape_pct": 30.545120591593644,
+              "p90_ape_pct": 45.7933629089261,
+              "max_ape_pct": 56.09836636636184,
+              "median_signed_pct": -30.545120591593644
+            }
+          }
+        },
+        "pooled": {
+          "volume_median_ape_pct_median_over_families": 16.1879628731469,
+          "mass_median_ape_pct_median_over_families": 21.975723870312336,
+          "volume_p90_ape_pct_median_over_families": 35.261283027322136,
+          "mass_p90_ape_pct_median_over_families": 38.84131486500815
+        }
+      },
+      "all_later_levels": {
+        "families": {
+          "Vishay MKP1848": {
+            "volume": {
+              "n": 148,
+              "mae": 7.158049158955401,
+              "median_ape_pct": 13.179361207346558,
+              "p90_ape_pct": 33.17259471264406,
+              "max_ape_pct": 57.38895190162814,
+              "median_signed_pct": -13.179361207346558
+            },
+            "mass": {
+              "n": 148,
+              "mae": 8.612757494711339,
+              "median_ape_pct": 13.406327149031029,
+              "p90_ape_pct": 31.8892668210902,
+              "max_ape_pct": 57.964251623830684,
+              "median_signed_pct": -10.10314045059799
+            }
+          },
+          "Vishay MKP1848S": {
+            "volume": {
+              "n": 49,
+              "mae": 3.3960779872545057,
+              "median_ape_pct": 9.271058316470917,
+              "p90_ape_pct": 17.833143767835445,
+              "max_ape_pct": 33.09488213561003,
+              "median_signed_pct": -2.988173647921477
+            },
+            "mass": {
+              "n": 49,
+              "mae": 10.488095628885175,
+              "median_ape_pct": 38.43154634387369,
+              "p90_ape_pct": 58.342671006835026,
+              "max_ape_pct": 74.23405076845896,
+              "median_signed_pct": 38.43154634387369
+            }
+          },
+          "TDK B3277 P": {
+            "volume": {
+              "n": 41,
+              "mae": 11.954740178304913,
+              "median_ape_pct": 35.467631979846345,
+              "p90_ape_pct": 40.37970305840324,
+              "max_ape_pct": 45.14941297831216,
+              "median_signed_pct": -35.467631979846345
+            },
+            "mass": {
+              "n": 41,
+              "mae": 15.866401397301846,
+              "median_ape_pct": 39.20816071300775,
+              "p90_ape_pct": 51.02387022021384,
+              "max_ape_pct": 52.7491090044363,
+              "median_signed_pct": -39.20816071300774
+            }
+          },
+          "TDK B3267": {
+            "volume": {
+              "n": 96,
+              "mae": 49.55894067991136,
+              "median_ape_pct": 59.860874491664596,
+              "p90_ape_pct": 66.345993749215,
+              "max_ape_pct": 71.53868040279961,
+              "median_signed_pct": -59.860874491664596
+            },
+            "mass": {
+              "n": 96,
+              "mae": 56.185306019986136,
+              "median_ape_pct": 63.63787995474003,
+              "p90_ape_pct": 67.67438634437515,
+              "max_ape_pct": 70.42190084664927,
+              "median_signed_pct": -63.63787995474003
+            }
+          },
+          "TDK B3277 T": {
+            "volume": {
+              "n": 6,
+              "mae": 6.5911307215756665,
+              "median_ape_pct": 8.361701306832769,
+              "p90_ape_pct": 17.726630787974855,
+              "max_ape_pct": 21.11056327247945,
+              "median_signed_pct": -8.361701306832769
+            },
+            "mass": {
+              "n": 6,
+              "mae": 2.7150913763756854,
+              "median_ape_pct": 1.499668962051033,
+              "p90_ape_pct": 11.565860360127731,
+              "max_ape_pct": 15.203187489582884,
+              "median_signed_pct": -1.4996689620510317
+            }
+          },
+          "TDK B3277 H/M": {
+            "volume": {
+              "n": 197,
+              "mae": 9.01647728496211,
+              "median_ape_pct": 19.196564538947243,
+              "p90_ape_pct": 37.3499713420002,
+              "max_ape_pct": 48.770522371076694,
+              "median_signed_pct": -19.196564538947236
+            },
+            "mass": {
+              "n": 197,
+              "mae": 12.407721377025446,
+              "median_ape_pct": 30.545120591593644,
+              "p90_ape_pct": 45.7933629089261,
+              "max_ape_pct": 56.09836636636184,
+              "median_signed_pct": -30.545120591593644
+            }
+          }
+        },
+        "pooled": {
+          "volume_median_ape_pct_median_over_families": 16.1879628731469,
+          "mass_median_ape_pct_median_over_families": 34.48833346773367,
+          "volume_p90_ape_pct_median_over_families": 35.261283027322136,
+          "mass_p90_ape_pct_median_over_families": 48.40861656456997
+        }
+      }
+    },
+    {
+      "trained_on_levels": "0..2",
+      "families": [
+        "TDK B3277 D/E/G/J",
+        "TDK B3277 H/M",
+        "TDK B3277 X/Y/Z",
+        "Vishay MKP1848",
+        "Vishay MKP1848C"
+      ],
+      "in_pool_cv": {
+        "families": {
+          "Vishay MKP1848C": {
+            "volume": {
+              "n": 180,
+              "mae": 7.550558432253144,
+              "median_ape_pct": 11.1766938384037,
+              "p90_ape_pct": 31.162820207653287,
+              "max_ape_pct": 47.85662449913973,
+              "median_signed_pct": 7.677464492862329
+            },
+            "mass": {
+              "n": 180,
+              "mae": 10.439804642238439,
+              "median_ape_pct": 16.842672898906038,
+              "p90_ape_pct": 41.46316154479611,
+              "max_ape_pct": 72.63369470207518,
+              "median_signed_pct": 11.256636632456818
+            }
+          },
+          "Vishay MKP1848": {
+            "volume": {
+              "n": 148,
+              "mae": 6.323294859169389,
+              "median_ape_pct": 9.974371187030648,
+              "p90_ape_pct": 27.88454946028938,
+              "max_ape_pct": 52.385434847614555,
+              "median_signed_pct": -4.508698770695285
+            },
+            "mass": {
+              "n": 148,
+              "mae": 8.294826364009506,
+              "median_ape_pct": 13.75952359733659,
+              "p90_ape_pct": 29.61312924422485,
+              "max_ape_pct": 55.177461314652696,
+              "median_signed_pct": -5.148421801404829
+            }
+          },
+          "TDK B3277 D/E/G/J": {
+            "volume": {
+              "n": 80,
+              "mae": 10.852035369864975,
+              "median_ape_pct": 5.40197393007433,
+              "p90_ape_pct": 19.8125351593988,
+              "max_ape_pct": 36.291352774395314,
+              "median_signed_pct": -2.57695886654552
+            },
+            "mass": {
+              "n": 80,
+              "mae": 12.944127450720611,
+              "median_ape_pct": 9.278739650377071,
+              "p90_ape_pct": 19.770267361791667,
+              "max_ape_pct": 30.68333284603843,
+              "median_signed_pct": -7.936144529417893
+            }
+          },
+          "TDK B3277 H/M": {
+            "volume": {
+              "n": 197,
+              "mae": 7.075112582114355,
+              "median_ape_pct": 12.864464612422665,
+              "p90_ape_pct": 30.153044403910485,
+              "max_ape_pct": 40.181391092002414,
+              "median_signed_pct": -12.864464612422665
+            },
+            "mass": {
+              "n": 197,
+              "mae": 10.369859702495626,
+              "median_ape_pct": 24.446784659062928,
+              "p90_ape_pct": 38.33535846014565,
+              "max_ape_pct": 50.8723885794147,
+              "median_signed_pct": -24.446784659062924
+            }
+          },
+          "TDK B3277 X/Y/Z": {
+            "volume": {
+              "n": 89,
+              "mae": 4.5337033355875285,
+              "median_ape_pct": 14.378752955017504,
+              "p90_ape_pct": 29.391235923020243,
+              "max_ape_pct": 45.060941609688385,
+              "median_signed_pct": 14.27912642417728
+            },
+            "mass": {
+              "n": 89,
+              "mae": 4.621340609803608,
+              "median_ape_pct": 10.598864232613161,
+              "p90_ape_pct": 24.522867960012043,
+              "max_ape_pct": 36.21432006845014,
+              "median_signed_pct": 3.2037885145993705
+            }
+          }
+        },
+        "pooled": {
+          "volume_median_ape_pct_median_over_families": 11.1766938384037,
+          "mass_median_ape_pct_median_over_families": 13.75952359733659,
+          "volume_p90_ape_pct_median_over_families": 29.391235923020243,
+          "mass_p90_ape_pct_median_over_families": 29.61312924422485
+        }
+      },
+      "parameters": {
+        "v_star_V": 229.71024848478763,
+        "alpha": 11.164692189241944,
+        "beta_mm": 5.459846334976038,
+        "density": 1.095465603686386
+      },
+      "next_level": {
+        "families": {
+          "Vishay MKP1848S": {
+            "volume": {
+              "n": 49,
+              "mae": 3.6589563344046514,
+              "median_ape_pct": 8.210877912408494,
+              "p90_ape_pct": 22.99141368264299,
+              "max_ape_pct": 31.18650943824041,
+              "median_signed_pct": 4.227185253699561
+            },
+            "mass": {
+              "n": 49,
+              "mae": 12.388997426090882,
+              "median_ape_pct": 48.78074478697928,
+              "p90_ape_pct": 74.02341432747936,
+              "max_ape_pct": 85.92521195472038,
+              "median_signed_pct": 48.78074478697927
+            }
+          },
+          "TDK B3277 T": {
+            "volume": {
+              "n": 6,
+              "mae": 3.9144265109355083,
+              "median_ape_pct": 4.616773986735744,
+              "p90_ape_pct": 13.107696733844975,
+              "max_ape_pct": 18.6719611000855,
+              "median_signed_pct": -4.61677398673574
+            },
+            "mass": {
+              "n": 6,
+              "mae": 2.727289336859132,
+              "median_ape_pct": 3.3869851984010206,
+              "p90_ape_pct": 8.908490931299534,
+              "max_ape_pct": 13.332403473514736,
+              "median_signed_pct": 1.6455709412271369
+            }
+          }
+        },
+        "pooled": {
+          "volume_median_ape_pct_median_over_families": 6.413825949572119,
+          "mass_median_ape_pct_median_over_families": 26.08386499269015,
+          "volume_p90_ape_pct_median_over_families": 18.04955520824398,
+          "mass_p90_ape_pct_median_over_families": 41.46595262938945
+        }
+      },
+      "all_later_levels": {
+        "families": {
+          "Vishay MKP1848S": {
+            "volume": {
+              "n": 49,
+              "mae": 3.6589563344046514,
+              "median_ape_pct": 8.210877912408494,
+              "p90_ape_pct": 22.99141368264299,
+              "max_ape_pct": 31.18650943824041,
+              "median_signed_pct": 4.227185253699561
+            },
+            "mass": {
+              "n": 49,
+              "mae": 12.388997426090882,
+              "median_ape_pct": 48.78074478697928,
+              "p90_ape_pct": 74.02341432747936,
+              "max_ape_pct": 85.92521195472038,
+              "median_signed_pct": 48.78074478697927
+            }
+          },
+          "TDK B3277 P": {
+            "volume": {
+              "n": 41,
+              "mae": 10.225232036078891,
+              "median_ape_pct": 27.544506593046837,
+              "p90_ape_pct": 34.10617592676249,
+              "max_ape_pct": 38.08015277658458,
+              "median_signed_pct": -27.544506593046837
+            },
+            "mass": {
+              "n": 41,
+              "mae": 14.20173528216865,
+              "median_ape_pct": 34.47511345400962,
+              "p90_ape_pct": 43.988079010911214,
+              "max_ape_pct": 47.11720764991835,
+              "median_signed_pct": -34.47511345400962
+            }
+          },
+          "TDK B3267": {
+            "volume": {
+              "n": 96,
+              "mae": 48.356999991801665,
+              "median_ape_pct": 57.12730642526817,
+              "p90_ape_pct": 64.94496522534362,
+              "max_ape_pct": 71.86955767909919,
+              "median_signed_pct": -57.12730642526817
+            },
+            "mass": {
+              "n": 96,
+              "mae": 55.14815836763122,
+              "median_ape_pct": 60.60342706245167,
+              "p90_ape_pct": 65.58195038301797,
+              "max_ape_pct": 70.53953045587585,
+              "median_signed_pct": -60.60342706245167
+            }
+          },
+          "TDK B3277 T": {
+            "volume": {
+              "n": 6,
+              "mae": 3.9144265109355083,
+              "median_ape_pct": 4.616773986735744,
+              "p90_ape_pct": 13.107696733844975,
+              "max_ape_pct": 18.6719611000855,
+              "median_signed_pct": -4.61677398673574
+            },
+            "mass": {
+              "n": 6,
+              "mae": 2.727289336859132,
+              "median_ape_pct": 3.3869851984010206,
+              "p90_ape_pct": 8.908490931299534,
+              "max_ape_pct": 13.332403473514736,
+              "median_signed_pct": 1.6455709412271369
+            }
+          }
+        },
+        "pooled": {
+          "volume_median_ape_pct_median_over_families": 17.877692252727666,
+          "mass_median_ape_pct_median_over_families": 41.62792912049445,
+          "volume_p90_ape_pct_median_over_families": 28.548794804702737,
+          "mass_p90_ape_pct_median_over_families": 54.785014696964595
+        }
+      }
+    },
+    {
+      "trained_on_levels": "0..3",
+      "families": [
+        "TDK B3277 D/E/G/J",
+        "TDK B3277 H/M",
+        "TDK B3277 T",
+        "TDK B3277 X/Y/Z",
+        "Vishay MKP1848",
+        "Vishay MKP1848C",
+        "Vishay MKP1848S"
+      ],
+      "in_pool_cv": {
+        "families": {
+          "Vishay MKP1848C": {
+            "volume": {
+              "n": 180,
+              "mae": 7.27481557359986,
+              "median_ape_pct": 11.336381244338167,
+              "p90_ape_pct": 29.701003079183565,
+              "max_ape_pct": 44.399129405521734,
+              "median_signed_pct": 7.340666190079226
+            },
+            "mass": {
+              "n": 180,
+              "mae": 8.636479144894786,
+              "median_ape_pct": 12.954278927405504,
+              "p90_ape_pct": 31.15528052774379,
+              "max_ape_pct": 57.38714021732703,
+              "median_signed_pct": 0.9214499577084978
+            }
+          },
+          "Vishay MKP1848": {
+            "volume": {
+              "n": 148,
+              "mae": 6.2353939245740255,
+              "median_ape_pct": 9.932883962569958,
+              "p90_ape_pct": 27.107138182115193,
+              "max_ape_pct": 49.853732514993595,
+              "median_signed_pct": -4.697602547603729
+            },
+            "mass": {
+              "n": 148,
+              "mae": 9.251971546723741,
+              "median_ape_pct": 14.978629005514287,
+              "p90_ape_pct": 32.92427910739615,
+              "max_ape_pct": 58.305473179419984,
+              "median_signed_pct": -12.80363755441355
+            }
+          },
+          "Vishay MKP1848S": {
+            "volume": {
+              "n": 49,
+              "mae": 3.6659229495228964,
+              "median_ape_pct": 7.851089874205649,
+              "p90_ape_pct": 22.200721798170147,
+              "max_ape_pct": 30.485906946807788,
+              "median_signed_pct": 4.720662641789608
+            },
+            "mass": {
+              "n": 49,
+              "mae": 8.811190561978872,
+              "median_ape_pct": 34.92405885239035,
+              "p90_ape_pct": 58.768591276166745,
+              "max_ape_pct": 67.81191059294662,
+              "median_signed_pct": 34.92405885239036
+            }
+          },
+          "TDK B3277 D/E/G/J": {
+            "volume": {
+              "n": 80,
+              "mae": 10.207636719815678,
+              "median_ape_pct": 5.775812853509185,
+              "p90_ape_pct": 19.96280199198771,
+              "max_ape_pct": 34.60886986995179,
+              "median_signed_pct": -1.9820979375572478
+            },
+            "mass": {
+              "n": 80,
+              "mae": 19.351165660672336,
+              "median_ape_pct": 15.764845383295201,
+              "p90_ape_pct": 27.826785875845406,
+              "max_ape_pct": 35.28166336170791,
+              "median_signed_pct": -15.764845383295196
+            }
+          },
+          "TDK B3277 T": {
+            "volume": {
+              "n": 6,
+              "mae": 4.515115087105619,
+              "median_ape_pct": 5.1629104255672145,
+              "p90_ape_pct": 14.077471924428211,
+              "max_ape_pct": 18.803207614605576,
+              "median_signed_pct": -5.162910425567214
+            },
+            "mass": {
+              "n": 6,
+              "mae": 6.624306869229559,
+              "median_ape_pct": 8.499598055957241,
+              "p90_ape_pct": 17.10051531270708,
+              "max_ape_pct": 21.659983734533366,
+              "median_signed_pct": -8.499598055957241
+            }
+          },
+          "TDK B3277 H/M": {
+            "volume": {
+              "n": 197,
+              "mae": 7.317335548919098,
+              "median_ape_pct": 13.065984211075804,
+              "p90_ape_pct": 30.712763169311692,
+              "max_ape_pct": 40.09383081714819,
+              "median_signed_pct": -13.065984211075799
+            },
+            "mass": {
+              "n": 197,
+              "mae": 13.82443688677188,
+              "median_ape_pct": 31.24396919284583,
+              "p90_ape_pct": 44.634808659293576,
+              "max_ape_pct": 54.03972963827971,
+              "median_signed_pct": -31.24396919284583
+            }
+          },
+          "TDK B3277 X/Y/Z": {
+            "volume": {
+              "n": 89,
+              "mae": 4.458569075353125,
+              "median_ape_pct": 14.68506540756348,
+              "p90_ape_pct": 29.62235722872212,
+              "max_ape_pct": 44.714957932382596,
+              "median_signed_pct": 14.632601102486188
+            },
+            "mass": {
+              "n": 89,
+              "mae": 3.9147617366914633,
+              "median_ape_pct": 10.13420628865056,
+              "p90_ape_pct": 22.618594143843318,
+              "max_ape_pct": 35.09280295149001,
+              "median_signed_pct": -5.446566381142559
+            }
+          }
+        },
+        "pooled": {
+          "volume_median_ape_pct_median_over_families": 9.932883962569958,
+          "mass_median_ape_pct_median_over_families": 14.978629005514287,
+          "volume_p90_ape_pct_median_over_families": 27.107138182115193,
+          "mass_p90_ape_pct_median_over_families": 31.15528052774379
+        }
+      },
+      "parameters": {
+        "v_star_V": 250.48075090701465,
+        "alpha": 11.028140781813278,
+        "beta_mm": 5.4418522376364304,
+        "density": 0.9982323758033196
+      },
+      "next_level": {
+        "families": {
+          "TDK B3277 P": {
+            "volume": {
+              "n": 41,
+              "mae": 10.118853221752536,
+              "median_ape_pct": 27.091301353655258,
+              "p90_ape_pct": 34.06189442285743,
+              "max_ape_pct": 37.90173998156667,
+              "median_signed_pct": -27.09130135365526
+            },
+            "mass": {
+              "n": 41,
+              "mae": 16.620929445307823,
+              "median_ape_pct": 40.328217129509255,
+              "p90_ape_pct": 48.84410672991215,
+              "max_ape_pct": 51.67222065257846,
+              "median_signed_pct": -40.32821712950925
+            }
+          }
+        },
+        "pooled": {
+          "volume_median_ape_pct_median_over_families": 27.091301353655258,
+          "mass_median_ape_pct_median_over_families": 40.328217129509255,
+          "volume_p90_ape_pct_median_over_families": 34.06189442285743,
+          "mass_p90_ape_pct_median_over_families": 48.84410672991215
+        }
+      },
+      "all_later_levels": {
+        "families": {
+          "TDK B3277 P": {
+            "volume": {
+              "n": 41,
+              "mae": 10.118853221752536,
+              "median_ape_pct": 27.091301353655258,
+              "p90_ape_pct": 34.06189442285743,
+              "max_ape_pct": 37.90173998156667,
+              "median_signed_pct": -27.09130135365526
+            },
+            "mass": {
+              "n": 41,
+              "mae": 16.620929445307823,
+              "median_ape_pct": 40.328217129509255,
+              "p90_ape_pct": 48.84410672991215,
+              "max_ape_pct": 51.67222065257846,
+              "median_signed_pct": -40.32821712950925
+            }
+          },
+          "TDK B3267": {
+            "volume": {
+              "n": 96,
+              "mae": 47.98034318888809,
+              "median_ape_pct": 56.60568083768287,
+              "p90_ape_pct": 64.56108249418796,
+              "max_ape_pct": 70.9349596303669,
+              "median_signed_pct": -56.60568083768287
+            },
+            "mass": {
+              "n": 96,
+              "mae": 57.75456518316724,
+              "median_ape_pct": 63.67117958325619,
+              "p90_ape_pct": 68.23797111473255,
+              "max_ape_pct": 72.29519015858324,
+              "median_signed_pct": -63.67117958325619
+            }
+          }
+        },
+        "pooled": {
+          "volume_median_ape_pct_median_over_families": 41.84849109566906,
+          "mass_median_ape_pct_median_over_families": 51.99969835638272,
+          "volume_p90_ape_pct_median_over_families": 49.31148845852269,
+          "mass_p90_ape_pct_median_over_families": 58.54103892232234
+        }
+      }
+    },
+    {
+      "trained_on_levels": "0..4",
+      "families": [
+        "TDK B3277 D/E/G/J",
+        "TDK B3277 H/M",
+        "TDK B3277 P",
+        "TDK B3277 T",
+        "TDK B3277 X/Y/Z",
+        "Vishay MKP1848",
+        "Vishay MKP1848C",
+        "Vishay MKP1848S"
+      ],
+      "in_pool_cv": {
+        "families": {
+          "Vishay MKP1848C": {
+            "volume": {
+              "n": 180,
+              "mae": 7.580679072581366,
+              "median_ape_pct": 13.236635706667244,
+              "p90_ape_pct": 33.910458816569,
+              "max_ape_pct": 52.94232494069553,
+              "median_signed_pct": 11.249409258752852
+            },
+            "mass": {
+              "n": 180,
+              "mae": 8.724142330618973,
+              "median_ape_pct": 13.926541396870634,
+              "p90_ape_pct": 33.592823448530055,
+              "max_ape_pct": 63.09884754631234,
+              "median_signed_pct": 3.919803647271136
+            }
+          },
+          "Vishay MKP1848": {
+            "volume": {
+              "n": 148,
+              "mae": 6.068292361428619,
+              "median_ape_pct": 10.689120023868568,
+              "p90_ape_pct": 26.520616662341922,
+              "max_ape_pct": 47.15778390621285,
+              "median_signed_pct": -1.2371539728424752
+            },
+            "mass": {
+              "n": 148,
+              "mae": 8.818355565825753,
+              "median_ape_pct": 13.576276199898176,
+              "p90_ape_pct": 32.43694608784507,
+              "max_ape_pct": 55.78912417688077,
+              "median_signed_pct": -9.262919588424262
+            }
+          },
+          "Vishay MKP1848S": {
+            "volume": {
+              "n": 49,
+              "mae": 4.081325473429064,
+              "median_ape_pct": 9.798644545691417,
+              "p90_ape_pct": 25.854155731735105,
+              "max_ape_pct": 33.3038415385784,
+              "median_signed_pct": 9.274506855492447
+            },
+            "mass": {
+              "n": 49,
+              "mae": 9.97260415410155,
+              "median_ape_pct": 40.749348152739465,
+              "p90_ape_pct": 64.80354081130412,
+              "max_ape_pct": 72.61041013321528,
+              "median_signed_pct": 40.74934815273947
+            }
+          },
+          "TDK B3277 P": {
+            "volume": {
+              "n": 41,
+              "mae": 9.261157400086015,
+              "median_ape_pct": 23.999742227675927,
+              "p90_ape_pct": 31.893859233247735,
+              "max_ape_pct": 34.452201271938485,
+              "median_signed_pct": -23.999742227675924
+            },
+            "mass": {
+              "n": 41,
+              "mae": 15.766345925580609,
+              "median_ape_pct": 38.02445968604632,
+              "p90_ape_pct": 45.50341384293765,
+              "max_ape_pct": 48.17049112013482,
+              "median_signed_pct": -38.02445968604632
+            }
+          },
+          "TDK B3277 D/E/G/J": {
+            "volume": {
+              "n": 80,
+              "mae": 10.672767322332273,
+              "median_ape_pct": 6.417509018784219,
+              "p90_ape_pct": 21.94838277434937,
+              "max_ape_pct": 34.600947836370594,
+              "median_signed_pct": -0.4386734009277915
+            },
+            "mass": {
+              "n": 80,
+              "mae": 19.326882414507192,
+              "median_ape_pct": 13.51884989749634,
+              "p90_ape_pct": 25.88026200104284,
+              "max_ape_pct": 35.06721259489776,
+              "median_signed_pct": -13.518849897496338
+            }
+          },
+          "TDK B3277 T": {
+            "volume": {
+              "n": 6,
+              "mae": 3.1979504445952096,
+              "median_ape_pct": 2.677094624729491,
+              "p90_ape_pct": 11.917707111561668,
+              "max_ape_pct": 16.282971391981345,
+              "median_signed_pct": -2.6770946247294924
+            },
+            "mass": {
+              "n": 6,
+              "mae": 4.935291664962338,
+              "median_ape_pct": 5.455977420541372,
+              "p90_ape_pct": 14.432740621705308,
+              "max_ape_pct": 18.673362529794897,
+              "median_signed_pct": -5.45597742054137
+            }
+          },
+          "TDK B3277 H/M": {
+            "volume": {
+              "n": 197,
+              "mae": 6.752505274595325,
+              "median_ape_pct": 12.494972249706397,
+              "p90_ape_pct": 28.23357970844692,
+              "max_ape_pct": 37.421896675135024,
+              "median_signed_pct": -10.867624578213587
+            },
+            "mass": {
+              "n": 197,
+              "mae": 12.809542105819036,
+              "median_ape_pct": 28.29798862099458,
+              "p90_ape_pct": 42.308434321954635,
+              "max_ape_pct": 50.856438323095865,
+              "median_signed_pct": -28.297988620994573
+            }
+          },
+          "TDK B3277 X/Y/Z": {
+            "volume": {
+              "n": 89,
+              "mae": 5.478255569704813,
+              "median_ape_pct": 17.25896049979457,
+              "p90_ape_pct": 36.10352927752321,
+              "max_ape_pct": 55.02443777522422,
+              "median_signed_pct": 17.25896049979456
+            },
+            "mass": {
+              "n": 89,
+              "mae": 3.5786000396348174,
+              "median_ape_pct": 8.37622324041226,
+              "p90_ape_pct": 20.090766652304804,
+              "max_ape_pct": 32.493658921641526,
+              "median_signed_pct": -1.6429825432909717
+            }
+          }
+        },
+        "pooled": {
+          "volume_median_ape_pct_median_over_families": 11.592046136787483,
+          "mass_median_ape_pct_median_over_families": 13.751408798384405,
+          "volume_p90_ape_pct_median_over_families": 27.377098185394424,
+          "mass_p90_ape_pct_median_over_families": 33.014884768187564
+        }
+      },
+      "parameters": {
+        "v_star_V": 259.3056325979338,
+        "alpha": 10.798176415549575,
+        "beta_mm": 6.1960276569913795,
+        "density": 0.9996062722825079
+      },
+      "next_level": {
+        "families": {
+          "TDK B3267": {
+            "volume": {
+              "n": 96,
+              "mae": 47.027436262133,
+              "median_ape_pct": 55.03981905530291,
+              "p90_ape_pct": 63.59015223679205,
+              "max_ape_pct": 69.93949026148937,
+              "median_signed_pct": -55.0398190553029
+            },
+            "mass": {
+              "n": 96,
+              "mae": 56.75937495047551,
+              "median_ape_pct": 61.25622512860387,
+              "p90_ape_pct": 67.0643111536465,
+              "max_ape_pct": 71.00808672417334,
+              "median_signed_pct": -61.25622512860387
+            }
+          }
+        },
+        "pooled": {
+          "volume_median_ape_pct_median_over_families": 55.03981905530291,
+          "mass_median_ape_pct_median_over_families": 61.25622512860387,
+          "volume_p90_ape_pct_median_over_families": 63.59015223679205,
+          "mass_p90_ape_pct_median_over_families": 67.0643111536465
+        }
+      },
+      "all_later_levels": {
+        "families": {
+          "TDK B3267": {
+            "volume": {
+              "n": 96,
+              "mae": 47.027436262133,
+              "median_ape_pct": 55.03981905530291,
+              "p90_ape_pct": 63.59015223679205,
+              "max_ape_pct": 69.93949026148937,
+              "median_signed_pct": -55.0398190553029
+            },
+            "mass": {
+              "n": 96,
+              "mae": 56.75937495047551,
+              "median_ape_pct": 61.25622512860387,
+              "p90_ape_pct": 67.0643111536465,
+              "max_ape_pct": 71.00808672417334,
+              "median_signed_pct": -61.25622512860387
+            }
+          }
+        },
+        "pooled": {
+          "volume_median_ape_pct_median_over_families": 55.03981905530291,
+          "mass_median_ape_pct_median_over_families": 61.25622512860387,
+          "volume_p90_ape_pct_median_over_families": 63.59015223679205,
+          "mass_p90_ape_pct_median_over_families": 67.0643111536465
+        }
+      }
+    },
+    {
+      "trained_on_levels": "0..5",
+      "families": [
+        "TDK B3267",
+        "TDK B3277 D/E/G/J",
+        "TDK B3277 H/M",
+        "TDK B3277 P",
+        "TDK B3277 T",
+        "TDK B3277 X/Y/Z",
+        "Vishay MKP1848",
+        "Vishay MKP1848C",
+        "Vishay MKP1848S"
+      ],
+      "in_pool_cv": {
+        "families": {
+          "Vishay MKP1848C": {
+            "volume": {
+              "n": 180,
+              "mae": 9.1751815297098,
+              "median_ape_pct": 18.751610124190638,
+              "p90_ape_pct": 40.11845017982375,
+              "max_ape_pct": 71.02610666702117,
+              "median_signed_pct": 17.016735931663806
+            },
+            "mass": {
+              "n": 180,
+              "mae": 8.532145938656555,
+              "median_ape_pct": 14.783537163307987,
+              "p90_ape_pct": 36.93506439248606,
+              "max_ape_pct": 65.66004187943246,
+              "median_signed_pct": 7.204068861739932
+            }
+          },
+          "Vishay MKP1848": {
+            "volume": {
+              "n": 148,
+              "mae": 5.730550250760645,
+              "median_ape_pct": 10.527961997025692,
+              "p90_ape_pct": 26.969766512461568,
+              "max_ape_pct": 53.33910523002776,
+              "median_signed_pct": 3.1892728654816183
+            },
+            "mass": {
+              "n": 148,
+              "mae": 8.679577088691605,
+              "median_ape_pct": 14.000082358915153,
+              "p90_ape_pct": 31.40605359281203,
+              "max_ape_pct": 50.565263330913645,
+              "median_signed_pct": -7.361688944345751
+            }
+          },
+          "Vishay MKP1848S": {
+            "volume": {
+              "n": 49,
+              "mae": 6.0963838259535725,
+              "median_ape_pct": 17.916954055959835,
+              "p90_ape_pct": 29.55204469229719,
+              "max_ape_pct": 34.78753020480381,
+              "median_signed_pct": 17.916954055959835
+            },
+            "mass": {
+              "n": 49,
+              "mae": 10.93291885453784,
+              "median_ape_pct": 43.8391386195937,
+              "p90_ape_pct": 65.63757068712212,
+              "max_ape_pct": 68.44179071108665,
+              "median_signed_pct": 43.8391386195937
+            }
+          },
+          "TDK B3277 P": {
+            "volume": {
+              "n": 41,
+              "mae": 7.526428500851311,
+              "median_ape_pct": 17.548415146999876,
+              "p90_ape_pct": 28.4819220085897,
+              "max_ape_pct": 33.32324430130507,
+              "median_signed_pct": -17.548415146999872
+            },
+            "mass": {
+              "n": 41,
+              "mae": 14.732233978163416,
+              "median_ape_pct": 34.09404225092595,
+              "p90_ape_pct": 42.15943872868291,
+              "max_ape_pct": 45.61046535398633,
+              "median_signed_pct": -34.09404225092595
+            }
+          },
+          "TDK B3267": {
+            "volume": {
+              "n": 96,
+              "mae": 43.709414201247256,
+              "median_ape_pct": 48.6479324733756,
+              "p90_ape_pct": 59.10361243236299,
+              "max_ape_pct": 66.90441260193623,
+              "median_signed_pct": -48.6479324733756
+            },
+            "mass": {
+              "n": 96,
+              "mae": 54.385560299412596,
+              "median_ape_pct": 57.15309742232891,
+              "p90_ape_pct": 64.53058280327973,
+              "max_ape_pct": 70.75666484079659,
+              "median_signed_pct": -57.15309742232891
+            }
+          },
+          "TDK B3277 D/E/G/J": {
+            "volume": {
+              "n": 80,
+              "mae": 11.424056239861207,
+              "median_ape_pct": 8.865813196812217,
+              "p90_ape_pct": 23.820651166305872,
+              "max_ape_pct": 55.811084153289556,
+              "median_signed_pct": 3.4539474012650673
+            },
+            "mass": {
+              "n": 80,
+              "mae": 19.530402678267137,
+              "median_ape_pct": 12.576876700114573,
+              "p90_ape_pct": 25.938879951558157,
+              "max_ape_pct": 35.25565139643334,
+              "median_signed_pct": -12.57687670011457
+            }
+          },
+          "TDK B3277 T": {
+            "volume": {
+              "n": 6,
+              "mae": 3.263447398999604,
+              "median_ape_pct": 3.859123970640857,
+              "p90_ape_pct": 11.116399674006933,
+              "max_ape_pct": 11.886190847095927,
+              "median_signed_pct": -0.6325532489769414
+            },
+            "mass": {
+              "n": 6,
+              "mae": 4.752534561252689,
+              "median_ape_pct": 6.663082039490995,
+              "p90_ape_pct": 12.834130338682629,
+              "max_ape_pct": 15.11446768266122,
+              "median_signed_pct": -5.917015838025813
+            }
+          },
+          "TDK B3277 H/M": {
+            "volume": {
+              "n": 197,
+              "mae": 7.006523403486379,
+              "median_ape_pct": 15.362209296726812,
+              "p90_ape_pct": 31.276099709446452,
+              "max_ape_pct": 47.87036861128928,
+              "median_signed_pct": -4.293701931595939
+            },
+            "mass": {
+              "n": 197,
+              "mae": 12.537766992388406,
+              "median_ape_pct": 24.940750119524296,
+              "p90_ape_pct": 44.07717418803681,
+              "max_ape_pct": 50.99579871996368,
+              "median_signed_pct": -24.940750119524292
+            }
+          },
+          "TDK B3277 X/Y/Z": {
+            "volume": {
+              "n": 89,
+              "mae": 7.907308814433134,
+              "median_ape_pct": 23.149642980571446,
+              "p90_ape_pct": 47.44305876387981,
+              "max_ape_pct": 67.5326605124722,
+              "median_signed_pct": 23.14964298057145
+            },
+            "mass": {
+              "n": 89,
+              "mae": 4.273129004716062,
+              "median_ape_pct": 9.240892853088777,
+              "p90_ape_pct": 22.225967779726933,
+              "max_ape_pct": 34.87100812698325,
+              "median_signed_pct": 0.4537459195006033
+            }
+          }
+        },
+        "pooled": {
+          "volume_median_ape_pct_median_over_families": 17.548415146999876,
+          "mass_median_ape_pct_median_over_families": 14.783537163307987,
+          "volume_p90_ape_pct_median_over_families": 29.55204469229719,
+          "mass_p90_ape_pct_median_over_families": 36.93506439248606
+        }
+      },
+      "parameters": {
+        "v_star_V": 428.4074980716767,
+        "alpha": 9.557405701934751,
+        "beta_mm": 7.220158024560344,
+        "density": 0.9740936343851196
+      }
+    }
+  ],
+  "measured_dissimilarity_anchor_model": {
+    "Vishay MKP1848C": {
+      "level": 0,
+      "group": "G1",
+      "rows": 180,
+      "median_volume_bias_pct": -0.2547257894670474,
+      "median_abs_volume_error_pct": 9.593894476784248,
+      "median_mass_over_volume": 1.0732919254658384
+    },
+    "TDK B3277 D/E/G/J": {
+      "level": 1,
+      "group": "G1",
+      "rows": 80,
+      "median_volume_bias_pct": -10.634241387501897,
+      "median_abs_volume_error_pct": 11.912473702780074,
+      "median_mass_over_volume": 1.1594202898550725
+    },
+    "TDK B3277 X/Y/Z": {
+      "level": 1,
+      "group": "G1",
+      "rows": 89,
+      "median_volume_bias_pct": 5.623631767491477,
+      "median_abs_volume_error_pct": 8.59146877854846,
+      "median_mass_over_volume": 1.2055455093429777
+    },
+    "Vishay MKP1848": {
+      "level": 2,
+      "group": "G2",
+      "rows": 148,
+      "median_volume_bias_pct": -13.233208029641897,
+      "median_abs_volume_error_pct": 13.332257885632288,
+      "median_mass_over_volume": 1.0658078368223296
+    },
+    "TDK B3277 H/M": {
+      "level": 2,
+      "group": "G2",
+      "rows": 197,
+      "median_volume_bias_pct": -19.415168278424787,
+      "median_abs_volume_error_pct": 19.415168278424787,
+      "median_mass_over_volume": 1.2825201765293932
+    },
+    "Vishay MKP1848S": {
+      "level": 3,
+      "group": "G3",
+      "rows": 49,
+      "median_volume_bias_pct": -1.521214898081169,
+      "median_abs_volume_error_pct": 6.56083935612608,
+      "median_mass_over_volume": 0.80411407199626
+    },
+    "TDK B3277 T": {
+      "level": 3,
+      "group": "G3",
+      "rows": 6,
+      "median_volume_bias_pct": -12.01956313491026,
+      "median_abs_volume_error_pct": 12.014924005390132,
+      "median_mass_over_volume": 1.027974384900573
+    },
+    "TDK B3277 P": {
+      "level": 4,
+      "group": "G4",
+      "rows": 41,
+      "median_volume_bias_pct": -31.126777382557137,
+      "median_abs_volume_error_pct": 31.126777382557137,
+      "median_mass_over_volume": 1.2004801920768309
+    },
+    "TDK B3267": {
+      "level": 5,
+      "group": "G5",
+      "rows": 96,
+      "median_volume_bias_pct": -58.67019212765897,
+      "median_abs_volume_error_pct": 58.67013256520621,
+      "median_mass_over_volume": 1.2004801920768309
+    }
+  },
+  "spearman_level_vs_measured_dissimilarity": 0.6166666666666666,
+  "group_correction": {
+    "generic_only_leave_one_family_out": {
+      "families": {
+        "Vishay MKP1848C": {
+          "volume": {
+            "n": 180,
+            "mae": 9.97994381772168,
+            "median_ape_pct": 19.907972512943893,
+            "p90_ape_pct": 42.40244286472835,
+            "max_ape_pct": 74.13105050603484,
+            "median_signed_pct": 19.616704207615975
+          },
+          "mass": {
+            "n": 180,
+            "mae": 8.500860237085787,
+            "median_ape_pct": 15.269795005873144,
+            "p90_ape_pct": 39.518060064611284,
+            "max_ape_pct": 68.17596451179409,
+            "median_signed_pct": 9.395140310624173
+          }
+        },
+        "Vishay MKP1848": {
+          "volume": {
+            "n": 148,
+            "mae": 5.710758945216796,
+            "median_ape_pct": 10.172588416638861,
+            "p90_ape_pct": 27.15905935669473,
+            "max_ape_pct": 54.44855881327074,
+            "median_signed_pct": 2.8380547883386176
+          },
+          "mass": {
+            "n": 148,
+            "mae": 8.785673464771364,
+            "median_ape_pct": 13.900279093208981,
+            "p90_ape_pct": 32.112909824676485,
+            "max_ape_pct": 50.67865959946819,
+            "median_signed_pct": -7.590443179156148
+          }
+        },
+        "Vishay MKP1848S": {
+          "volume": {
+            "n": 49,
+            "mae": 6.62149338317829,
+            "median_ape_pct": 20.755564829603856,
+            "p90_ape_pct": 31.20229172876873,
+            "max_ape_pct": 37.47138303763271,
+            "median_signed_pct": 20.755564829603856
+          },
+          "mass": {
+            "n": 49,
+            "mae": 15.197742448358325,
+            "median_ape_pct": 59.21813947430136,
+            "p90_ape_pct": 82.35699522777297,
+            "max_ape_pct": 85.37147801762622,
+            "median_signed_pct": 59.218139474301346
+          }
+        },
+        "TDK B3277 P": {
+          "volume": {
+            "n": 41,
+            "mae": 8.054213545250347,
+            "median_ape_pct": 19.55459569250198,
+            "p90_ape_pct": 30.486338472584446,
+            "max_ape_pct": 34.38562470400234,
+            "median_signed_pct": -19.554595692501987
+          },
+          "mass": {
+            "n": 41,
+            "mae": 15.470113064434312,
+            "median_ape_pct": 36.85007336803701,
+            "p90_ape_pct": 43.91936105401142,
+            "max_ape_pct": 47.71551382752131,
+            "median_signed_pct": -36.85007336803701
+          }
+        },
+        "TDK B3267": {
+          "volume": {
+            "n": 96,
+            "mae": 47.027436262133,
+            "median_ape_pct": 55.03981905530291,
+            "p90_ape_pct": 63.59015223679205,
+            "max_ape_pct": 69.93949026148937,
+            "median_signed_pct": -55.0398190553029
+          },
+          "mass": {
+            "n": 96,
+            "mae": 56.75937495047551,
+            "median_ape_pct": 61.25622512860387,
+            "p90_ape_pct": 67.0643111536465,
+            "max_ape_pct": 71.00808672417334,
+            "median_signed_pct": -61.25622512860387
+          }
+        },
+        "TDK B3277 D/E/G/J": {
+          "volume": {
+            "n": 80,
+            "mae": 11.716826210552528,
+            "median_ape_pct": 9.042228524168108,
+            "p90_ape_pct": 25.390466527796622,
+            "max_ape_pct": 57.087184381676416,
+            "median_signed_pct": 3.4221614295708913
+          },
+          "mass": {
+            "n": 80,
+            "mae": 20.963101553013654,
+            "median_ape_pct": 13.996850595254589,
+            "p90_ape_pct": 26.999173944630428,
+            "max_ape_pct": 35.74869062947751,
+            "median_signed_pct": -13.996850595254596
+          }
+        },
+        "TDK B3277 T": {
+          "volume": {
+            "n": 6,
+            "mae": 3.388835617574832,
+            "median_ape_pct": 3.8077345003490692,
+            "p90_ape_pct": 11.689098353631769,
+            "max_ape_pct": 13.651245371998789,
+            "median_signed_pct": 0.3401044659090968
+          },
+          "mass": {
+            "n": 6,
+            "mae": 4.661546028323676,
+            "median_ape_pct": 7.033980893138869,
+            "p90_ape_pct": 12.491397203213705,
+            "max_ape_pct": 15.03562859378222,
+            "median_signed_pct": -5.560585037485566
+          }
+        },
+        "TDK B3277 H/M": {
+          "volume": {
+            "n": 197,
+            "mae": 8.001250380979972,
+            "median_ape_pct": 17.206451512419566,
+            "p90_ape_pct": 35.51686780386256,
+            "max_ape_pct": 49.10877654933042,
+            "median_signed_pct": -6.201522035334051
+          },
+          "mass": {
+            "n": 197,
+            "mae": 14.08003655370381,
+            "median_ape_pct": 27.54234457708596,
+            "p90_ape_pct": 48.18935220110421,
+            "max_ape_pct": 55.39089301353643,
+            "median_signed_pct": -27.542344577085963
+          }
+        },
+        "TDK B3277 X/Y/Z": {
+          "volume": {
+            "n": 89,
+            "mae": 9.24424995349478,
+            "median_ape_pct": 28.237040094501175,
+            "p90_ape_pct": 52.78402609562449,
+            "max_ape_pct": 75.7637432282758,
+            "median_signed_pct": 28.237040094501186
+          },
+          "mass": {
+            "n": 89,
+            "mae": 4.162877979029989,
+            "median_ape_pct": 9.225134374279484,
+            "p90_ape_pct": 21.482331048644156,
+            "max_ape_pct": 35.853329125295176,
+            "median_signed_pct": 1.4568054809691366
+          }
+        }
+      },
+      "pooled": {
+        "volume_median_ape_pct_median_over_families": 19.55459569250198,
+        "mass_median_ape_pct_median_over_families": 15.269795005873144,
+        "volume_p90_ape_pct_median_over_families": 31.20229172876873,
+        "mass_p90_ape_pct_median_over_families": 39.518060064611284
+      }
+    },
+    "new_family_in_known_group_leave_one_family_out": {
+      "families": {
+        "Vishay MKP1848C": {
+          "volume": {
+            "n": 180,
+            "mae": 6.679143479470468,
+            "median_ape_pct": 10.46803928229001,
+            "p90_ape_pct": 25.91294943961567,
+            "max_ape_pct": 54.33553479212796,
+            "median_signed_pct": 1.3086205107211035
+          },
+          "mass": {
+            "n": 180,
+            "mae": 10.818655146203016,
+            "median_ape_pct": 17.141364078956585,
+            "p90_ape_pct": 35.010038314121914,
+            "max_ape_pct": 62.94959023585493,
+            "median_signed_pct": -15.670879567927503
+          }
+        },
+        "Vishay MKP1848": {
+          "volume": {
+            "n": 148,
+            "mae": 9.152785760919103,
+            "median_ape_pct": 17.13993013055343,
+            "p90_ape_pct": 33.523659790274316,
+            "max_ape_pct": 47.84456833568856,
+            "median_signed_pct": 11.451348239639547
+          },
+          "mass": {
+            "n": 148,
+            "mae": 8.45198491149317,
+            "median_ape_pct": 13.206150115494436,
+            "p90_ape_pct": 31.411126781913364,
+            "max_ape_pct": 58.00572017483761,
+            "median_signed_pct": -7.664336028716162
+          }
+        },
+        "Vishay MKP1848S": {
+          "volume": {
+            "n": 49,
+            "mae": 4.702915314374098,
+            "median_ape_pct": 9.774600442598924,
+            "p90_ape_pct": 27.79940490694638,
+            "max_ape_pct": 37.31257313381229,
+            "median_signed_pct": 9.321167696126142
+          },
+          "mass": {
+            "n": 49,
+            "mae": 13.213497374065318,
+            "median_ape_pct": 48.49223863349334,
+            "p90_ape_pct": 71.07916168450862,
+            "max_ape_pct": 88.0860817379801,
+            "median_signed_pct": 48.49223863349334
+          }
+        },
+        "TDK B3277 D/E/G/J": {
+          "volume": {
+            "n": 80,
+            "mae": 15.101756479674602,
+            "median_ape_pct": 10.857475246866255,
+            "p90_ape_pct": 21.001418614116282,
+            "max_ape_pct": 39.13921572618103,
+            "median_signed_pct": -10.857475246866255
+          },
+          "mass": {
+            "n": 80,
+            "mae": 12.263892979700561,
+            "median_ape_pct": 9.66302265657546,
+            "p90_ape_pct": 21.0520558940401,
+            "max_ape_pct": 30.892179872935728,
+            "median_signed_pct": -7.961790303772098
+          }
+        },
+        "TDK B3277 T": {
+          "volume": {
+            "n": 6,
+            "mae": 5.568334323963074,
+            "median_ape_pct": 6.377163764522455,
+            "p90_ape_pct": 16.026478351747343,
+            "max_ape_pct": 20.046068828062634,
+            "median_signed_pct": -6.377163764522459
+          },
+          "mass": {
+            "n": 6,
+            "mae": 4.295541882605978,
+            "median_ape_pct": 8.008224569269728,
+            "p90_ape_pct": 8.609542789232066,
+            "max_ape_pct": 9.057584794931483,
+            "median_signed_pct": 7.884187577045932
+          }
+        },
+        "TDK B3277 H/M": {
+          "volume": {
+            "n": 197,
+            "mae": 5.796823684345056,
+            "median_ape_pct": 11.058656583310334,
+            "p90_ape_pct": 28.420513474805166,
+            "max_ape_pct": 41.612910299264236,
+            "median_signed_pct": -5.813910741825701
+          },
+          "mass": {
+            "n": 197,
+            "mae": 7.986764805998377,
+            "median_ape_pct": 17.710092121965644,
+            "p90_ape_pct": 36.31343855162032,
+            "max_ape_pct": 48.43130632159226,
+            "median_signed_pct": -17.091908857674788
+          }
+        },
+        "TDK B3277 X/Y/Z": {
+          "volume": {
+            "n": 89,
+            "mae": 3.8548132425900183,
+            "median_ape_pct": 10.094329073525813,
+            "p90_ape_pct": 22.771883062232185,
+            "max_ape_pct": 34.368497372637684,
+            "median_signed_pct": 9.992176935888985
+          },
+          "mass": {
+            "n": 89,
+            "mae": 5.521515303400471,
+            "median_ape_pct": 11.231882434212014,
+            "p90_ape_pct": 25.52741692218229,
+            "max_ape_pct": 34.566808480595725,
+            "median_signed_pct": 3.6940418769740413
+          }
+        }
+      },
+      "pooled": {
+        "volume_median_ape_pct_median_over_families": 10.46803928229001,
+        "mass_median_ape_pct_median_over_families": 13.206150115494436,
+        "volume_p90_ape_pct_median_over_families": 25.91294943961567,
+        "mass_p90_ape_pct_median_over_families": 31.411126781913364
+      },
+      "density_level_used": {
+        "TDK B3277 D/E/G/J": "manufacturer_group",
+        "TDK B3277 H/M": "manufacturer",
+        "TDK B3277 T": "manufacturer",
+        "TDK B3277 X/Y/Z": "manufacturer_group",
+        "Vishay MKP1848": "manufacturer",
+        "Vishay MKP1848C": "manufacturer",
+        "Vishay MKP1848S": "manufacturer"
+      }
+    },
+    "known_family_leave_one_package_out": {
+      "families": {
+        "Vishay MKP1848C": {
+          "volume": {
+            "n": 180,
+            "mae": 6.491881717883156,
+            "median_ape_pct": 10.472261863865556,
+            "p90_ape_pct": 26.703669186052103,
+            "max_ape_pct": 54.121171035581526,
+            "median_signed_pct": 1.1051472748228042
+          },
+          "mass": {
+            "n": 180,
+            "mae": 8.81200880714481,
+            "median_ape_pct": 13.545054022992526,
+            "p90_ape_pct": 32.132070702169,
+            "max_ape_pct": 55.4578478820866,
+            "median_signed_pct": -0.4225060102403255
+          }
+        },
+        "Vishay MKP1848": {
+          "volume": {
+            "n": 148,
+            "mae": 7.656040561900755,
+            "median_ape_pct": 14.161341847095393,
+            "p90_ape_pct": 29.387891260576538,
+            "max_ape_pct": 48.05687514269382,
+            "median_signed_pct": 5.979936895918836
+          },
+          "mass": {
+            "n": 148,
+            "mae": 8.935835039249111,
+            "median_ape_pct": 15.737501891287941,
+            "p90_ape_pct": 33.68087578845304,
+            "max_ape_pct": 58.952114810955194,
+            "median_signed_pct": 5.7390210244461
+          }
+        },
+        "Vishay MKP1848S": {
+          "volume": {
+            "n": 49,
+            "mae": 4.061061690434238,
+            "median_ape_pct": 9.37511242989547,
+            "p90_ape_pct": 23.840802959574628,
+            "max_ape_pct": 31.09911013756236,
+            "median_signed_pct": 3.816615262938483
+          },
+          "mass": {
+            "n": 49,
+            "mae": 4.222608792283055,
+            "median_ape_pct": 13.179480404348315,
+            "p90_ape_pct": 31.707959142461007,
+            "max_ape_pct": 37.72942693560235,
+            "median_signed_pct": 7.008931568165733
+          }
+        },
+        "TDK B3277 P": {
+          "volume": {
+            "n": 41,
+            "mae": 2.863885714301458,
+            "median_ape_pct": 6.677354046869496,
+            "p90_ape_pct": 14.280392814947811,
+            "max_ape_pct": 18.802022813288826,
+            "median_signed_pct": -2.4935811952849996
+          },
+          "mass": {
+            "n": 41,
+            "mae": 4.309486177314773,
+            "median_ape_pct": 10.674593545699889,
+            "p90_ape_pct": 21.729796620028743,
+            "max_ape_pct": 32.90658454514354,
+            "median_signed_pct": -1.2563589222766458
+          }
+        },
+        "TDK B3267": {
+          "volume": {
+            "n": 96,
+            "mae": 8.103649581859633,
+            "median_ape_pct": 8.593934861900413,
+            "p90_ape_pct": 18.323165487710874,
+            "max_ape_pct": 30.080200011245438,
+            "median_signed_pct": 0.3734310502455651
+          },
+          "mass": {
+            "n": 96,
+            "mae": 8.115573968961684,
+            "median_ape_pct": 7.546674304086498,
+            "p90_ape_pct": 16.78929936881068,
+            "max_ape_pct": 24.097912251387267,
+            "median_signed_pct": -2.98222036898908
+          }
+        },
+        "TDK B3277 D/E/G/J": {
+          "volume": {
+            "n": 80,
+            "mae": 11.718518407676807,
+            "median_ape_pct": 7.114422155575095,
+            "p90_ape_pct": 17.49710994842368,
+            "max_ape_pct": 37.03765441920028,
+            "median_signed_pct": -6.94006387329626
+          },
+          "mass": {
+            "n": 80,
+            "mae": 11.206973024619007,
+            "median_ape_pct": 8.61879985931911,
+            "p90_ape_pct": 19.70607954662394,
+            "max_ape_pct": 31.509262921709023,
+            "median_signed_pct": -6.738065819790984
+          }
+        },
+        "TDK B3277 T": {
+          "volume": {
+            "n": 6,
+            "mae": 5.840021803503022,
+            "median_ape_pct": 6.855052502119169,
+            "p90_ape_pct": 16.440001434184598,
+            "max_ape_pct": 20.432984736121355,
+            "median_signed_pct": -6.855052502119169
+          },
+          "mass": {
+            "n": 6,
+            "mae": 4.393971363016153,
+            "median_ape_pct": 8.124397078225423,
+            "p90_ape_pct": 8.850168454951651,
+            "max_ape_pct": 9.298466282779119,
+            "median_signed_pct": 8.124397078225421
+          }
+        },
+        "TDK B3277 H/M": {
+          "volume": {
+            "n": 197,
+            "mae": 5.182206915047776,
+            "median_ape_pct": 11.98302730921349,
+            "p90_ape_pct": 23.988961926192776,
+            "max_ape_pct": 36.55398272795682,
+            "median_signed_pct": -1.6000406727541328
+          },
+          "mass": {
+            "n": 197,
+            "mae": 7.12896721492352,
+            "median_ape_pct": 12.140469349174667,
+            "p90_ape_pct": 31.383100559619326,
+            "max_ape_pct": 49.63841675367089,
+            "median_signed_pct": -6.024073263390206
+          }
+        },
+        "TDK B3277 X/Y/Z": {
+          "volume": {
+            "n": 89,
+            "mae": 2.9433006622791784,
+            "median_ape_pct": 7.599668225632692,
+            "p90_ape_pct": 20.61133306142583,
+            "max_ape_pct": 29.70505490086029,
+            "median_signed_pct": 6.165574770961801
+          },
+          "mass": {
+            "n": 89,
+            "mae": 5.53592778882327,
+            "median_ape_pct": 10.823785533922603,
+            "p90_ape_pct": 25.682915884442092,
+            "max_ape_pct": 34.679830527220425,
+            "median_signed_pct": 3.2758106937631926
+          }
+        }
+      },
+      "pooled": {
+        "volume_median_ape_pct_median_over_families": 8.593934861900413,
+        "mass_median_ape_pct_median_over_families": 10.823785533922603,
+        "volume_p90_ape_pct_median_over_families": 20.61133306142583,
+        "mass_p90_ape_pct_median_over_families": 25.682915884442092
+      }
+    },
+    "final_coefficients": {
+      "shared_volume_law": {
+        "v_star_V": 268.44143054320244,
+        "alpha": 10.969606020306422,
+        "beta_mm": 4.50186400330833
+      },
+      "macro_group_volume_factor": {
+        "G1": {
+          "factor": 1.0,
+          "description": "Standard industrial DC-link (85 degC rated, compact)",
+          "families": [
+            "TDK B3277 D/E/G/J",
+            "TDK B3277 X/Y/Z",
+            "Vishay MKP1848C"
+          ]
+        },
+        "G2": {
+          "factor": 1.21499612149256,
+          "description": "Ruggedized DC-link (AEC-Q200 / humidity THB)",
+          "families": [
+            "TDK B3277 H/M",
+            "Vishay MKP1848"
+          ]
+        },
+        "G3": {
+          "factor": 1.0700286380678474,
+          "description": "Low-profile / slim DC-link",
+          "families": [
+            "TDK B3277 T",
+            "Vishay MKP1848S"
+          ]
+        },
+        "G4": {
+          "factor": 1.494877601549585,
+          "description": "High-temperature automotive DC-link (105-125 degC)",
+          "families": [
+            "TDK B3277 P"
+          ]
+        },
+        "G5": {
+          "factor": 2.4973010235190296,
+          "description": "Older-generation DC-link",
+          "families": [
+            "TDK B3267"
+          ]
+        }
+      },
+      "density_g_per_cm3": {
+        "manufacturer_group": {
+          "Vishay / G1": 1.0549337126439975,
+          "Vishay / G2": 1.0626184327222539,
+          "Vishay / G3": 0.7931338041144871,
+          "TDK / G4": 1.1955706840491283,
+          "TDK / G5": 1.1790845507178502,
+          "TDK / G1": 1.1636921627930719,
+          "TDK / G3": 1.0279743849005734,
+          "TDK / G2": 1.2251941778962188
+        },
+        "manufacturer": {
+          "Vishay": 0.9335692531830085,
+          "TDK": 1.151352879965202
+        },
+        "all": {
+          "all": 1.057952456807372
+        }
+      }
+    }
+  }
+}

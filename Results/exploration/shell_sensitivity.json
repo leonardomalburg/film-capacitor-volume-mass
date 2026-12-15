@@ -1,0 +1,272 @@
+{
+  "scenario": "idealized open five-sided case, constant wall thickness, H is open direction",
+  "note": "Effective fitted coefficients are not verified material densities; no known test dimensions used in early-design predictions.",
+  "grouping": {
+    "electrical_specifications": {
+      "mass_g": {
+        "earlier_power_mass_g": {
+          "mae": 10.957408385616075,
+          "median_absolute_percentage_error": 15.085589478773276,
+          "p90_absolute_percentage_error": 37.20288077234331
+        },
+        "earlier_curved_mass_g": {
+          "mae": 11.003751003255609,
+          "median_absolute_percentage_error": 15.516149651547131,
+          "p90_absolute_percentage_error": 37.59210023465268
+        },
+        "early_uniform_mass_g": {
+          "mae": 11.11404310616921,
+          "median_absolute_percentage_error": 15.567616744193192,
+          "p90_absolute_percentage_error": 37.15190172473418
+        },
+        "early_shell_0_5_mass_g": {
+          "mae": 11.390292913936173,
+          "median_absolute_percentage_error": 16.55776591062783,
+          "p90_absolute_percentage_error": 43.49595048634226
+        },
+        "early_shell_1_0_mass_g": {
+          "mae": 11.388548028860692,
+          "median_absolute_percentage_error": 16.53063969518054,
+          "p90_absolute_percentage_error": 43.455285228911535
+        },
+        "diagnostic_known_volume_uniform_mass_g": {
+          "mae": 5.372868897696879,
+          "median_absolute_percentage_error": 5.626065443891603,
+          "p90_absolute_percentage_error": 15.308191522714498
+        },
+        "diagnostic_known_dimensions_shell_0_5_mass_g": {
+          "mae": 5.6221452917396215,
+          "median_absolute_percentage_error": 7.155082612452783,
+          "p90_absolute_percentage_error": 24.256050487397978
+        },
+        "diagnostic_known_dimensions_shell_1_0_mass_g": {
+          "mae": 5.617236733453598,
+          "median_absolute_percentage_error": 7.1615444087060665,
+          "p90_absolute_percentage_error": 24.20149233443194
+        }
+      },
+      "body_volume_cm3": {
+        "earlier_power_volume_cm3": {
+          "mae": 8.26263324039241,
+          "median_absolute_percentage_error": 12.409804089619891,
+          "p90_absolute_percentage_error": 29.956711574031363
+        },
+        "earlier_curved_volume_cm3": {
+          "mae": 7.401099244863218,
+          "median_absolute_percentage_error": 11.415322832338381,
+          "p90_absolute_percentage_error": 29.613757542391838
+        },
+        "early_volume_cm3": {
+          "mae": 7.401099244863218,
+          "median_absolute_percentage_error": 11.41532283233847,
+          "p90_absolute_percentage_error": 29.61375754239176
+        }
+      },
+      "fitted_coefficients": [
+        {
+          "fold": 1,
+          "effective_uniform_density": 1.0236120847593693,
+          "shell_scenarios": {
+            "0.5": {
+              "effective_interior_g_per_cm3": 0.8893717888330028,
+              "effective_shell_g_per_cm3": 3.963995624941201
+            },
+            "1.0": {
+              "effective_interior_g_per_cm3": 0.886458421160604,
+              "effective_shell_g_per_cm3": 2.4809911214120772
+            }
+          }
+        },
+        {
+          "fold": 2,
+          "effective_uniform_density": 1.0772466254941107,
+          "shell_scenarios": {
+            "0.5": {
+              "effective_interior_g_per_cm3": 1.0479676139499026,
+              "effective_shell_g_per_cm3": 1.7155872365719127
+            },
+            "1.0": {
+              "effective_interior_g_per_cm3": 1.0472222040437054,
+              "effective_shell_g_per_cm3": 1.3947537198413242
+            }
+          }
+        },
+        {
+          "fold": 3,
+          "effective_uniform_density": 1.0504727245514323,
+          "shell_scenarios": {
+            "0.5": {
+              "effective_interior_g_per_cm3": 0.9598499352800361,
+              "effective_shell_g_per_cm3": 3.0302816223540763
+            },
+            "1.0": {
+              "effective_interior_g_per_cm3": 0.9578175017492452,
+              "effective_shell_g_per_cm3": 2.032355268297041
+            }
+          }
+        },
+        {
+          "fold": 4,
+          "effective_uniform_density": 1.0295374243099509,
+          "shell_scenarios": {
+            "0.5": {
+              "effective_interior_g_per_cm3": 0.8680553688236976,
+              "effective_shell_g_per_cm3": 4.450663804865148
+            },
+            "1.0": {
+              "effective_interior_g_per_cm3": 0.8645604962313879,
+              "effective_shell_g_per_cm3": 2.7232922298997297
+            }
+          }
+        },
+        {
+          "fold": 5,
+          "effective_uniform_density": 1.0687643341866733,
+          "shell_scenarios": {
+            "0.5": {
+              "effective_interior_g_per_cm3": 1.0220167993991158,
+              "effective_shell_g_per_cm3": 2.091250865525938
+            },
+            "1.0": {
+              "effective_interior_g_per_cm3": 1.020926392481035,
+              "effective_shell_g_per_cm3": 1.576331235376819
+            }
+          }
+        }
+      ]
+    },
+    "body_dimensions": {
+      "mass_g": {
+        "earlier_power_mass_g": {
+          "mae": 10.903683811927438,
+          "median_absolute_percentage_error": 14.825517854102516,
+          "p90_absolute_percentage_error": 38.085197089373324
+        },
+        "earlier_curved_mass_g": {
+          "mae": 11.12175980707859,
+          "median_absolute_percentage_error": 15.16083351943219,
+          "p90_absolute_percentage_error": 36.97305231543614
+        },
+        "early_uniform_mass_g": {
+          "mae": 11.149191501400939,
+          "median_absolute_percentage_error": 14.855932797154919,
+          "p90_absolute_percentage_error": 36.039577267331886
+        },
+        "early_shell_0_5_mass_g": {
+          "mae": 11.165868070208658,
+          "median_absolute_percentage_error": 16.44329966370298,
+          "p90_absolute_percentage_error": 43.028502108581726
+        },
+        "early_shell_1_0_mass_g": {
+          "mae": 11.163010585731895,
+          "median_absolute_percentage_error": 16.450167619198194,
+          "p90_absolute_percentage_error": 42.892205344182514
+        },
+        "diagnostic_known_volume_uniform_mass_g": {
+          "mae": 5.412725273221179,
+          "median_absolute_percentage_error": 5.404971094209898,
+          "p90_absolute_percentage_error": 15.243006640831341
+        },
+        "diagnostic_known_dimensions_shell_0_5_mass_g": {
+          "mae": 5.5855836445872775,
+          "median_absolute_percentage_error": 7.832799074147173,
+          "p90_absolute_percentage_error": 22.527176692424174
+        },
+        "diagnostic_known_dimensions_shell_1_0_mass_g": {
+          "mae": 5.581655536213621,
+          "median_absolute_percentage_error": 7.609182897488467,
+          "p90_absolute_percentage_error": 22.421829435761254
+        }
+      },
+      "body_volume_cm3": {
+        "earlier_power_volume_cm3": {
+          "mae": 8.336360236371194,
+          "median_absolute_percentage_error": 12.633846633275606,
+          "p90_absolute_percentage_error": 30.051865932410664
+        },
+        "earlier_curved_volume_cm3": {
+          "mae": 7.395179423391087,
+          "median_absolute_percentage_error": 11.870115555048333,
+          "p90_absolute_percentage_error": 29.594995398688628
+        },
+        "early_volume_cm3": {
+          "mae": 7.395179423391056,
+          "median_absolute_percentage_error": 11.870115555048509,
+          "p90_absolute_percentage_error": 29.59499539868838
+        }
+      },
+      "fitted_coefficients": [
+        {
+          "fold": 1,
+          "effective_uniform_density": 1.0500306344205357,
+          "shell_scenarios": {
+            "0.5": {
+              "effective_interior_g_per_cm3": 0.9493590156255219,
+              "effective_shell_g_per_cm3": 3.2717047770739156
+            },
+            "1.0": {
+              "effective_interior_g_per_cm3": 0.9472860512183252,
+              "effective_shell_g_per_cm3": 2.150084233660222
+            }
+          }
+        },
+        {
+          "fold": 2,
+          "effective_uniform_density": 1.0490426923811484,
+          "shell_scenarios": {
+            "0.5": {
+              "effective_interior_g_per_cm3": 0.944008129656886,
+              "effective_shell_g_per_cm3": 3.464945608724161
+            },
+            "1.0": {
+              "effective_interior_g_per_cm3": 0.9414872337774411,
+              "effective_shell_g_per_cm3": 2.25100423368127
+            }
+          }
+        },
+        {
+          "fold": 3,
+          "effective_uniform_density": 1.0465178846435197,
+          "shell_scenarios": {
+            "0.5": {
+              "effective_interior_g_per_cm3": 0.9626956253665647,
+              "effective_shell_g_per_cm3": 2.9391101466711587
+            },
+            "1.0": {
+              "effective_interior_g_per_cm3": 0.960686680956706,
+              "effective_shell_g_per_cm3": 1.9874861792772625
+            }
+          }
+        },
+        {
+          "fold": 4,
+          "effective_uniform_density": 1.0372261941424352,
+          "shell_scenarios": {
+            "0.5": {
+              "effective_interior_g_per_cm3": 0.9600762571477947,
+              "effective_shell_g_per_cm3": 2.7301567393147126
+            },
+            "1.0": {
+              "effective_interior_g_per_cm3": 0.958508247889221,
+              "effective_shell_g_per_cm3": 1.8753180311615805
+            }
+          }
+        },
+        {
+          "fold": 5,
+          "effective_uniform_density": 1.0886128290956363,
+          "shell_scenarios": {
+            "0.5": {
+              "effective_interior_g_per_cm3": 1.0722086713638832,
+              "effective_shell_g_per_cm3": 1.3711381301115226
+            },
+            "1.0": {
+              "effective_interior_g_per_cm3": 1.071433121706332,
+              "effective_shell_g_per_cm3": 1.2308161279878334
+            }
+          }
+        }
+      ]
+    }
+  }
+}

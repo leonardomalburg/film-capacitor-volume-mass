@@ -1,0 +1,1230 @@
+{
+  "description": "Physics-informed volume and mass model for boxed MKP film capacitors.",
+  "excluded_parts": [
+    "MKP1848C71412JY5",
+    "MKP1848C72010JY5",
+    "MKP1848C72490JY5",
+    "MKP1848C73280JY5",
+    "MKP1848C74060JY5",
+    "MKP1848C75050JY5"
+  ],
+  "development_cv": {
+    "electrical_specifications": {
+      "groups": 222,
+      "fold_parameters": [
+        {
+          "fold": 1,
+          "v_star_V": 413.82761622295806,
+          "alpha": 9.664674033478924,
+          "beta_mm": 6.089212253384798,
+          "floor_cm3": 5.472,
+          "effective_density": 1.01808841442166,
+          "core_density": 1.0857845816533631,
+          "overhead_density": 0.9405649976986344,
+          "unconstrained": [
+            1.0857845816533631,
+            0.9405649976986344
+          ]
+        },
+        {
+          "fold": 2,
+          "v_star_V": 379.51197530437014,
+          "alpha": 9.825162355685661,
+          "beta_mm": 6.13646973497355,
+          "floor_cm3": 5.472,
+          "effective_density": 1.0206688025014583,
+          "core_density": 1.0917291088329026,
+          "overhead_density": 0.9396485235920994,
+          "unconstrained": [
+            1.0917291088329026,
+            0.9396485235920994
+          ]
+        },
+        {
+          "fold": 3,
+          "v_star_V": 413.82761622295806,
+          "alpha": 9.685888443396458,
+          "beta_mm": 6.044385709935184,
+          "floor_cm3": 5.472,
+          "effective_density": 1.0186583731266121,
+          "core_density": 1.1030911427263383,
+          "overhead_density": 0.9210955024577914,
+          "unconstrained": [
+            1.1030911427263383,
+            0.9210955024577914
+          ]
+        },
+        {
+          "fold": 4,
+          "v_star_V": 399.7439277314502,
+          "alpha": 9.782475986665103,
+          "beta_mm": 5.944848166475183,
+          "floor_cm3": 5.472,
+          "effective_density": 1.0215479976459771,
+          "core_density": 1.0819188744321846,
+          "overhead_density": 0.950578980752065,
+          "unconstrained": [
+            1.0819188744321846,
+            0.950578980752065
+          ]
+        },
+        {
+          "fold": 5,
+          "v_star_V": 366.5961421664872,
+          "alpha": 9.97422415445677,
+          "beta_mm": 5.9883502927377705,
+          "floor_cm3": 5.472,
+          "effective_density": 1.0227737748751573,
+          "core_density": 1.0888225642300737,
+          "overhead_density": 0.945912681307252,
+          "unconstrained": [
+            1.0888225642300737,
+            0.945912681307252
+          ]
+        }
+      ],
+      "volume": {
+        "physics": {
+          "n": 328,
+          "mae": 6.434675181162167,
+          "median_ape_pct": 10.096989674324659,
+          "p90_ape_pct": 27.83123219897346,
+          "max_ape_pct": 46.235812654997055,
+          "median_signed_pct": 0.14274730050525264
+        },
+        "physics_with_min_case_floor": {
+          "n": 328,
+          "mae": 6.408550106525949,
+          "median_ape_pct": 9.753113720239451,
+          "p90_ape_pct": 27.017622991017298,
+          "max_ape_pct": 46.235812654997055,
+          "median_signed_pct": 0.14274730050525264
+        },
+        "power_law": {
+          "n": 328,
+          "mae": 6.786896044596563,
+          "median_ape_pct": 12.324417610834647,
+          "p90_ape_pct": 30.24400489993865,
+          "max_ape_pct": 53.81533661091248,
+          "median_signed_pct": 1.5202336122276616
+        }
+      },
+      "mass": {
+        "physics_density": {
+          "n": 328,
+          "mae": 8.735665983789701,
+          "median_ape_pct": 13.564188403498129,
+          "p90_ape_pct": 31.848891380949212,
+          "max_ape_pct": 55.70765737899149,
+          "median_signed_pct": -4.844057200382313
+        },
+        "physics_with_min_case_floor": {
+          "n": 328,
+          "mae": 8.752381285401977,
+          "median_ape_pct": 13.178574545284476,
+          "p90_ape_pct": 31.348245849373583,
+          "max_ape_pct": 55.296877180744744,
+          "median_signed_pct": -4.9548629915598
+        },
+        "physics_two_density": {
+          "n": 328,
+          "mae": 8.570471044662503,
+          "median_ape_pct": 13.166080538757308,
+          "p90_ape_pct": 32.1895862412516,
+          "max_ape_pct": 55.38826870358336,
+          "median_signed_pct": -4.137621142109532
+        },
+        "power_law": {
+          "n": 328,
+          "mae": 8.889371388620898,
+          "median_ape_pct": 15.186897434932389,
+          "p90_ape_pct": 36.94239762428528,
+          "max_ape_pct": 74.04412708400886,
+          "median_signed_pct": 1.1710939871708237
+        }
+      },
+      "by_reference_volume": {
+        "0-15 cm3": {
+          "rows": 52,
+          "mean_predicted_core_fraction": 0.34961844843428963,
+          "mass_phys": {
+            "n": 52,
+            "mae": 1.372480370726636,
+            "median_ape_pct": 12.871930349557442,
+            "p90_ape_pct": 31.287500976014183,
+            "max_ape_pct": 47.47713040610322,
+            "median_signed_pct": 1.8467172995084047
+          },
+          "mass_power": {
+            "n": 52,
+            "mae": 1.8496711029562543,
+            "median_ape_pct": 19.65703588773345,
+            "p90_ape_pct": 39.462846465443285,
+            "max_ape_pct": 55.970189176056415,
+            "median_signed_pct": 5.665305224701678
+          },
+          "vol_phys": {
+            "n": 52,
+            "mae": 1.2608562892836856,
+            "median_ape_pct": 11.632339763446634,
+            "p90_ape_pct": 36.19203606085748,
+            "max_ape_pct": 45.23003395619504,
+            "median_signed_pct": 7.902994124442209
+          },
+          "vol_power": {
+            "n": 52,
+            "mae": 1.5391481053838731,
+            "median_ape_pct": 15.29715772360582,
+            "p90_ape_pct": 39.67635960396028,
+            "max_ape_pct": 53.81533661091248,
+            "median_signed_pct": 6.051322957310101
+          },
+          "mass_floor": {
+            "n": 52,
+            "mae": 1.202568785659311,
+            "median_ape_pct": 10.526958810066084,
+            "p90_ape_pct": 26.49979887859025,
+            "max_ape_pct": 47.088063574806455,
+            "median_signed_pct": 1.9669604822083797
+          },
+          "vol_floor": {
+            "n": 52,
+            "mae": 1.0960673569629273,
+            "median_ape_pct": 9.983421317031876,
+            "p90_ape_pct": 29.5526299353441,
+            "max_ape_pct": 45.23003395619504,
+            "median_signed_pct": 7.902994124442209
+          }
+        },
+        "15-30 cm3": {
+          "rows": 88,
+          "mean_predicted_core_fraction": 0.4817243254376724,
+          "mass_phys": {
+            "n": 88,
+            "mae": 4.440507448763499,
+            "median_ape_pct": 13.603036120661125,
+            "p90_ape_pct": 37.83758122056482,
+            "max_ape_pct": 55.70765737899149,
+            "median_signed_pct": 1.3440166724490776
+          },
+          "mass_power": {
+            "n": 88,
+            "mae": 4.970962493683516,
+            "median_ape_pct": 18.03821263237291,
+            "p90_ape_pct": 48.536250839043774,
+            "max_ape_pct": 74.04412708400886,
+            "median_signed_pct": 10.55120794781298
+          },
+          "vol_phys": {
+            "n": 88,
+            "mae": 3.1271314759023094,
+            "median_ape_pct": 9.743978328067652,
+            "p90_ape_pct": 28.93941543526361,
+            "max_ape_pct": 46.235812654997055,
+            "median_signed_pct": 0.937935736352935
+          },
+          "vol_power": {
+            "n": 88,
+            "mae": 3.5042152587705755,
+            "median_ape_pct": 14.226452716684395,
+            "p90_ape_pct": 32.21216095315859,
+            "max_ape_pct": 47.53892175885737,
+            "median_signed_pct": 3.3737092556221704
+          },
+          "mass_floor": {
+            "n": 88,
+            "mae": 4.439222213557661,
+            "median_ape_pct": 13.659642339955234,
+            "p90_ape_pct": 37.8306932821579,
+            "max_ape_pct": 55.296877180744744,
+            "median_signed_pct": 1.0618387171570987
+          },
+          "vol_floor": {
+            "n": 88,
+            "mae": 3.1271314759023094,
+            "median_ape_pct": 9.743978328067652,
+            "p90_ape_pct": 28.93941543526361,
+            "max_ape_pct": 46.235812654997055,
+            "median_signed_pct": 0.937935736352935
+          }
+        },
+        "30-60 cm3": {
+          "rows": 62,
+          "mean_predicted_core_fraction": 0.5673182167409945,
+          "mass_phys": {
+            "n": 62,
+            "mae": 6.545800350981766,
+            "median_ape_pct": 13.379419818332089,
+            "p90_ape_pct": 24.678598831304413,
+            "max_ape_pct": 38.16908985055431,
+            "median_signed_pct": -6.475022129522484
+          },
+          "mass_power": {
+            "n": 62,
+            "mae": 6.829963108746144,
+            "median_ape_pct": 12.518230081550023,
+            "p90_ape_pct": 26.889586321197662,
+            "max_ape_pct": 49.330827791495075,
+            "median_signed_pct": 1.520749337114613
+          },
+          "vol_phys": {
+            "n": 62,
+            "mae": 5.052886614910971,
+            "median_ape_pct": 9.740027602328125,
+            "p90_ape_pct": 21.29133528028521,
+            "max_ape_pct": 33.77275444168807,
+            "median_signed_pct": -1.0802472097154514
+          },
+          "vol_power": {
+            "n": 62,
+            "mae": 5.552623808767553,
+            "median_ape_pct": 11.942612892056939,
+            "p90_ape_pct": 24.832695146823312,
+            "max_ape_pct": 40.91062665548299,
+            "median_signed_pct": 3.264988879058106
+          },
+          "mass_floor": {
+            "n": 62,
+            "mae": 6.567545734290118,
+            "median_ape_pct": 13.613605957387499,
+            "p90_ape_pct": 24.897828848161783,
+            "max_ape_pct": 37.80658142503114,
+            "median_signed_pct": -6.7340550446364
+          },
+          "vol_floor": {
+            "n": 62,
+            "mae": 5.052886614910971,
+            "median_ape_pct": 9.740027602328125,
+            "p90_ape_pct": 21.29133528028521,
+            "max_ape_pct": 33.77275444168807,
+            "median_signed_pct": -1.0802472097154514
+          }
+        },
+        "60-120 cm3": {
+          "rows": 119,
+          "mean_predicted_core_fraction": 0.6374170720404289,
+          "mass_phys": {
+            "n": 119,
+            "mae": 15.458695480468016,
+            "median_ape_pct": 13.988569606914997,
+            "p90_ape_pct": 32.267354825720105,
+            "max_ape_pct": 52.4803792776535,
+            "median_signed_pct": -9.9508627088303
+          },
+          "mass_power": {
+            "n": 119,
+            "mae": 14.621296297770554,
+            "median_ape_pct": 14.737635265259955,
+            "p90_ape_pct": 31.269561614688477,
+            "max_ape_pct": 52.55115448308322,
+            "median_signed_pct": -5.764320371811882
+          },
+          "vol_phys": {
+            "n": 119,
+            "mae": 11.017610760392051,
+            "median_ape_pct": 10.151623034537192,
+            "p90_ape_pct": 26.935878809446596,
+            "max_ape_pct": 41.587060985315446,
+            "median_signed_pct": -2.2112526036696334
+          },
+          "vol_power": {
+            "n": 119,
+            "mae": 10.710083596974307,
+            "median_ape_pct": 9.830039448495016,
+            "p90_ape_pct": 25.80439102840896,
+            "max_ape_pct": 39.91564205505099,
+            "median_signed_pct": -2.0487604208261234
+          },
+          "mass_floor": {
+            "n": 119,
+            "mae": 15.54289401160548,
+            "median_ape_pct": 14.02358478888655,
+            "p90_ape_pct": 32.45011371067925,
+            "max_ape_pct": 52.60505450644851,
+            "median_signed_pct": -10.184589259418653
+          },
+          "vol_floor": {
+            "n": 119,
+            "mae": 11.017610760392051,
+            "median_ape_pct": 10.151623034537192,
+            "p90_ape_pct": 26.935878809446596,
+            "max_ape_pct": 41.587060985315446,
+            "median_signed_pct": -2.2112526036696334
+          }
+        },
+        "120-inf cm3": {
+          "rows": 7,
+          "mean_predicted_core_fraction": 0.7363415677776015,
+          "mass_phys": {
+            "n": 7,
+            "mae": 22.53434628249789,
+            "median_ape_pct": 4.934150886161839,
+            "p90_ape_pct": 17.4622412469507,
+            "max_ape_pct": 20.809818519175828,
+            "median_signed_pct": -4.753963514602788
+          },
+          "mass_power": {
+            "n": 7,
+            "mae": 31.242035213260433,
+            "median_ape_pct": 7.996879937336719,
+            "p90_ape_pct": 23.290581005871132,
+            "max_ape_pct": 26.02451965848728,
+            "median_signed_pct": -7.99687993733672
+          },
+          "vol_phys": {
+            "n": 7,
+            "mae": 20.778101698271588,
+            "median_ape_pct": 4.991444114439551,
+            "p90_ape_pct": 17.374783181123053,
+            "max_ape_pct": 18.935627484046762,
+            "median_signed_pct": 1.204267640132728
+          },
+          "vol_power": {
+            "n": 7,
+            "mae": 31.276090598909928,
+            "median_ape_pct": 8.655145451782774,
+            "p90_ape_pct": 25.844008892443227,
+            "max_ape_pct": 28.641679281244965,
+            "median_signed_pct": -8.655145451782776
+          },
+          "mass_floor": {
+            "n": 7,
+            "mae": 22.97195815106439,
+            "median_ape_pct": 5.184948881602923,
+            "p90_ape_pct": 17.676471679656185,
+            "max_ape_pct": 21.015360165822926,
+            "median_signed_pct": -5.034088398307556
+          },
+          "vol_floor": {
+            "n": 7,
+            "mae": 20.778101698271588,
+            "median_ape_pct": 4.991444114439551,
+            "p90_ape_pct": 17.374783181123053,
+            "max_ape_pct": 18.935627484046762,
+            "median_signed_pct": 1.204267640132728
+          }
+        }
+      }
+    },
+    "body_dimensions": {
+      "groups": 17,
+      "fold_parameters": [
+        {
+          "fold": 1,
+          "v_star_V": 386.13954577665,
+          "alpha": 9.886904777900268,
+          "beta_mm": 5.859272551818836,
+          "floor_cm3": 5.472,
+          "effective_density": 1.0310642375534373,
+          "core_density": 1.0870695307057034,
+          "overhead_density": 0.960611101772905,
+          "unconstrained": [
+            1.0870695307057034,
+            0.960611101772905
+          ]
+        },
+        {
+          "fold": 2,
+          "v_star_V": 392.8828561813254,
+          "alpha": 9.710366512787575,
+          "beta_mm": 6.229783059074703,
+          "floor_cm3": 5.472,
+          "effective_density": 1.019367893794238,
+          "core_density": 1.1358714969735588,
+          "overhead_density": 0.8994224400628645,
+          "unconstrained": [
+            1.1358714969735588,
+            0.8994224400628645
+          ]
+        },
+        {
+          "fold": 3,
+          "v_star_V": 435.8889507505972,
+          "alpha": 9.4284487952946,
+          "beta_mm": 6.327408016517469,
+          "floor_cm3": 5.472,
+          "effective_density": 1.0117430169881478,
+          "core_density": 1.1343310318319508,
+          "overhead_density": 0.8816659011731174,
+          "unconstrained": [
+            1.1343310318319508,
+            0.8816659011731174
+          ]
+        },
+        {
+          "fold": 4,
+          "v_star_V": 372.9981582428597,
+          "alpha": 10.050310256159221,
+          "beta_mm": 5.70970994906388,
+          "floor_cm3": 7.392,
+          "effective_density": 1.0187471509263177,
+          "core_density": 0.997640208893727,
+          "overhead_density": 1.0467736539243406,
+          "unconstrained": [
+            0.997640208893727,
+            1.0467736539243406
+          ]
+        },
+        {
+          "fold": 5,
+          "v_star_V": 386.13954577665,
+          "alpha": 9.88233972057098,
+          "beta_mm": 5.989517198593439,
+          "floor_cm3": 5.472,
+          "effective_density": 1.0205462905293379,
+          "core_density": 1.077309517577206,
+          "overhead_density": 0.954873153070459,
+          "unconstrained": [
+            1.077309517577206,
+            0.954873153070459
+          ]
+        }
+      ],
+      "volume": {
+        "physics": {
+          "n": 328,
+          "mae": 6.546144612370105,
+          "median_ape_pct": 10.166364655174142,
+          "p90_ape_pct": 27.488651333932086,
+          "max_ape_pct": 46.220754379868424,
+          "median_signed_pct": -0.4592463753268161
+        },
+        "physics_with_min_case_floor": {
+          "n": 328,
+          "mae": 6.586446164079953,
+          "median_ape_pct": 11.017353352056475,
+          "p90_ape_pct": 31.720778849560038,
+          "max_ape_pct": 46.220754379868424,
+          "median_signed_pct": 0.3934128959830141
+        },
+        "power_law": {
+          "n": 328,
+          "mae": 6.725165789255156,
+          "median_ape_pct": 12.2993972769266,
+          "p90_ape_pct": 30.196865135757818,
+          "max_ape_pct": 56.81519251734485,
+          "median_signed_pct": 1.4639614445950189
+        }
+      },
+      "mass": {
+        "physics_density": {
+          "n": 328,
+          "mae": 8.740101934758156,
+          "median_ape_pct": 13.350275270575034,
+          "p90_ape_pct": 32.83989412847996,
+          "max_ape_pct": 56.91890158086122,
+          "median_signed_pct": -4.662031731063654
+        },
+        "physics_with_min_case_floor": {
+          "n": 328,
+          "mae": 8.789325678223456,
+          "median_ape_pct": 13.70831194157206,
+          "p90_ape_pct": 33.16812223389166,
+          "max_ape_pct": 56.30869721830557,
+          "median_signed_pct": -2.8525711225500237
+        },
+        "physics_two_density": {
+          "n": 328,
+          "mae": 8.710191354111336,
+          "median_ape_pct": 13.881049605320026,
+          "p90_ape_pct": 32.62516378562354,
+          "max_ape_pct": 56.51351232365707,
+          "median_signed_pct": -4.515042239709999
+        },
+        "power_law": {
+          "n": 328,
+          "mae": 8.95312886981266,
+          "median_ape_pct": 14.87891281247693,
+          "p90_ape_pct": 37.711917540996645,
+          "max_ape_pct": 76.11566913741716,
+          "median_signed_pct": 1.0404895449181328
+        }
+      },
+      "by_reference_volume": {
+        "0-15 cm3": {
+          "rows": 52,
+          "mean_predicted_core_fraction": 0.35118411929702903,
+          "mass_phys": {
+            "n": 52,
+            "mae": 1.400874754405576,
+            "median_ape_pct": 13.629342380141107,
+            "p90_ape_pct": 31.243593718689837,
+            "max_ape_pct": 47.850417096908316,
+            "median_signed_pct": 1.9272606207575982
+          },
+          "mass_power": {
+            "n": 52,
+            "mae": 1.9307719295394463,
+            "median_ape_pct": 21.161918319231997,
+            "p90_ape_pct": 41.365387759935096,
+            "max_ape_pct": 56.866436339065984,
+            "median_signed_pct": 7.164363090001924
+          },
+          "vol_phys": {
+            "n": 52,
+            "mae": 1.2923540117466332,
+            "median_ape_pct": 12.023539602336337,
+            "p90_ape_pct": 37.23611189370836,
+            "max_ape_pct": 43.87070417937869,
+            "median_signed_pct": 8.585145380551563
+          },
+          "vol_power": {
+            "n": 52,
+            "mae": 1.5915443639813454,
+            "median_ape_pct": 16.472508469329696,
+            "p90_ape_pct": 40.417605068705775,
+            "max_ape_pct": 56.81519251734485,
+            "median_signed_pct": 5.6645304575929645
+          },
+          "mass_floor": {
+            "n": 52,
+            "mae": 1.4830942663392142,
+            "median_ape_pct": 16.629659268896273,
+            "p90_ape_pct": 36.50154274720657,
+            "max_ape_pct": 43.54204208762043,
+            "median_signed_pct": 12.469322265169225
+          },
+          "vol_floor": {
+            "n": 52,
+            "mae": 1.5465637994549069,
+            "median_ape_pct": 20.507955111330205,
+            "p90_ape_pct": 35.08771929824561,
+            "max_ape_pct": 43.80646033429615,
+            "median_signed_pct": 20.50795511133021
+          }
+        },
+        "15-30 cm3": {
+          "rows": 88,
+          "mean_predicted_core_fraction": 0.495241252712396,
+          "mass_phys": {
+            "n": 88,
+            "mae": 4.423697484518259,
+            "median_ape_pct": 13.283226110884572,
+            "p90_ape_pct": 38.036915408930646,
+            "max_ape_pct": 56.91890158086122,
+            "median_signed_pct": 1.1052409946100572
+          },
+          "mass_power": {
+            "n": 88,
+            "mae": 4.987368351105564,
+            "median_ape_pct": 17.535219076871844,
+            "p90_ape_pct": 46.057803208698815,
+            "max_ape_pct": 76.11566913741716,
+            "median_signed_pct": 10.257606656459362
+          },
+          "vol_phys": {
+            "n": 88,
+            "mae": 3.1278385295495412,
+            "median_ape_pct": 9.498316017054446,
+            "p90_ape_pct": 29.39731821915191,
+            "max_ape_pct": 46.220754379868424,
+            "median_signed_pct": 0.14834063522165541
+          },
+          "vol_power": {
+            "n": 88,
+            "mae": 3.498703181557515,
+            "median_ape_pct": 13.657765460645935,
+            "p90_ape_pct": 31.435712227786915,
+            "max_ape_pct": 46.579794923996936,
+            "median_signed_pct": 4.515779118896579
+          },
+          "mass_floor": {
+            "n": 88,
+            "mae": 4.428736832751822,
+            "median_ape_pct": 13.288744988629391,
+            "p90_ape_pct": 38.04454917879182,
+            "max_ape_pct": 56.30869721830557,
+            "median_signed_pct": 0.8747280324366002
+          },
+          "vol_floor": {
+            "n": 88,
+            "mae": 3.1278385295495412,
+            "median_ape_pct": 9.498316017054446,
+            "p90_ape_pct": 29.39731821915191,
+            "max_ape_pct": 46.220754379868424,
+            "median_signed_pct": 0.14834063522165541
+          }
+        },
+        "30-60 cm3": {
+          "rows": 62,
+          "mean_predicted_core_fraction": 0.559741468011488,
+          "mass_phys": {
+            "n": 62,
+            "mae": 6.544820310794171,
+            "median_ape_pct": 12.95660081403254,
+            "p90_ape_pct": 24.79603229308941,
+            "max_ape_pct": 34.78848527500596,
+            "median_signed_pct": -8.659888362626955
+          },
+          "mass_power": {
+            "n": 62,
+            "mae": 6.721101781327316,
+            "median_ape_pct": 12.48746116996732,
+            "p90_ape_pct": 28.281133703446677,
+            "max_ape_pct": 47.18425108206979,
+            "median_signed_pct": 0.9718970181113451
+          },
+          "vol_phys": {
+            "n": 62,
+            "mae": 4.972957405462522,
+            "median_ape_pct": 9.281622054309377,
+            "p90_ape_pct": 21.7453988655182,
+            "max_ape_pct": 34.73429282865047,
+            "median_signed_pct": -1.3054311557241016
+          },
+          "vol_power": {
+            "n": 62,
+            "mae": 5.4529837633269524,
+            "median_ape_pct": 11.758365844798616,
+            "p90_ape_pct": 23.571067800415808,
+            "max_ape_pct": 41.56524712433046,
+            "median_signed_pct": 3.064336358981712
+          },
+          "mass_floor": {
+            "n": 62,
+            "mae": 6.575105853433818,
+            "median_ape_pct": 12.732202110826698,
+            "p90_ape_pct": 25.05149174084666,
+            "max_ape_pct": 34.40280758979567,
+            "median_signed_pct": -8.921244833480351
+          },
+          "vol_floor": {
+            "n": 62,
+            "mae": 4.972957405462522,
+            "median_ape_pct": 9.281622054309377,
+            "p90_ape_pct": 21.7453988655182,
+            "max_ape_pct": 34.73429282865047,
+            "median_signed_pct": -1.3054311557241016
+          }
+        },
+        "60-120 cm3": {
+          "rows": 119,
+          "mean_predicted_core_fraction": 0.6335910200253146,
+          "mass_phys": {
+            "n": 119,
+            "mae": 15.660189104087102,
+            "median_ape_pct": 13.68360908537728,
+            "p90_ape_pct": 33.09689467082445,
+            "max_ape_pct": 53.59454109320679,
+            "median_signed_pct": -10.508809167138555
+          },
+          "mass_power": {
+            "n": 119,
+            "mae": 14.797804793686652,
+            "median_ape_pct": 14.729453774185389,
+            "p90_ape_pct": 32.111138443023265,
+            "max_ape_pct": 51.743366262362045,
+            "median_signed_pct": -6.2985133470312205
+          },
+          "vol_phys": {
+            "n": 119,
+            "mae": 11.223311851996812,
+            "median_ape_pct": 11.020263256301913,
+            "p90_ape_pct": 27.022317616268708,
+            "max_ape_pct": 42.56673474369205,
+            "median_signed_pct": -1.8696643245114553
+          },
+          "vol_power": {
+            "n": 119,
+            "mae": 10.871540641453528,
+            "median_ape_pct": 10.901002420642621,
+            "p90_ape_pct": 26.462212531402585,
+            "max_ape_pct": 41.128104289403275,
+            "median_signed_pct": -2.023415651815874
+          },
+          "mass_floor": {
+            "n": 119,
+            "mae": 15.73368150252085,
+            "median_ape_pct": 13.742327826142436,
+            "p90_ape_pct": 33.29322095709921,
+            "max_ape_pct": 53.72732357782169,
+            "median_signed_pct": -10.764875219492431
+          },
+          "vol_floor": {
+            "n": 119,
+            "mae": 11.223311851996812,
+            "median_ape_pct": 11.020263256301913,
+            "p90_ape_pct": 27.022317616268708,
+            "max_ape_pct": 42.56673474369205,
+            "median_signed_pct": -1.8696643245114553
+          }
+        },
+        "120-inf cm3": {
+          "rows": 7,
+          "mean_predicted_core_fraction": 0.7511859917781599,
+          "mass_phys": {
+            "n": 7,
+            "mae": 19.325886582624893,
+            "median_ape_pct": 3.526071709581894,
+            "p90_ape_pct": 15.197591661930385,
+            "max_ape_pct": 18.574874751204796,
+            "median_signed_pct": -2.3003045813458245
+          },
+          "mass_power": {
+            "n": 7,
+            "mae": 31.384376167743763,
+            "median_ape_pct": 9.454729728492184,
+            "p90_ape_pct": 21.718640855121787,
+            "max_ape_pct": 24.528828941555002,
+            "median_signed_pct": -9.454729728492184
+          },
+          "vol_phys": {
+            "n": 7,
+            "mae": 22.969394874273288,
+            "median_ape_pct": 6.765302855611216,
+            "p90_ape_pct": 17.675203066439785,
+            "max_ape_pct": 19.560064571040385,
+            "median_signed_pct": 4.204371354597081
+          },
+          "vol_power": {
+            "n": 7,
+            "mae": 26.201408901765546,
+            "median_ape_pct": 6.909150463290464,
+            "p90_ape_pct": 21.961978871154738,
+            "max_ape_pct": 24.96631043475339,
+            "median_signed_pct": -6.752872563338741
+          },
+          "mass_floor": {
+            "n": 7,
+            "mae": 19.440631087516717,
+            "median_ape_pct": 3.5917003523675364,
+            "p90_ape_pct": 15.173647678192708,
+            "max_ape_pct": 18.630266094269444,
+            "median_signed_pct": -2.3667670808471875
+          },
+          "vol_floor": {
+            "n": 7,
+            "mae": 22.969394874273288,
+            "median_ape_pct": 6.765302855611216,
+            "p90_ape_pct": 17.675203066439785,
+            "max_ape_pct": 19.560064571040385,
+            "median_signed_pct": 4.204371354597081
+          }
+        }
+      }
+    }
+  },
+  "heldout": {
+    "frozen_model": {
+      "v_star_V": 392.8828561813254,
+      "alpha": 9.795252496153221,
+      "beta_mm": 6.040561196719035,
+      "floor_cm3": 5.472,
+      "effective_density": 1.0203248049421394,
+      "two_density_test": {
+        "core_density": 1.0901544394207108,
+        "overhead_density": 0.939610089480241,
+        "unconstrained": [
+          1.0901544394207108,
+          0.939610089480241
+        ]
+      },
+      "implied_min_field_slope_V_per_um": 233.71976856004713,
+      "implied_thickness_offset_um_at_that_field": 1.6809996800950373,
+      "input_range": {
+        "C_uF": [
+          1.0,
+          250.0
+        ],
+        "U_V": [
+          450.0,
+          1200.0
+        ]
+      }
+    },
+    "sets": {
+      "Vishay MKP1848S": {
+        "rows": 49,
+        "rows_outside_development_C_or_U_range": 0,
+        "reference_mass_over_volume_median": 0.80411407199626,
+        "volume": {
+          "physics": {
+            "n": 49,
+            "mae": 3.822211006079588,
+            "median_ape_pct": 10.648789976911276,
+            "p90_ape_pct": 16.947567246504807,
+            "max_ape_pct": 26.999317427670803,
+            "median_signed_pct": 5.3363974025743
+          },
+          "power_law": {
+            "n": 49,
+            "mae": 4.569349930514175,
+            "median_ape_pct": 12.083696962176239,
+            "p90_ape_pct": 21.069720107815368,
+            "max_ape_pct": 28.655583958814645,
+            "median_signed_pct": 10.072944659661509
+          }
+        },
+        "mass": {
+          "zero_shot_physics_dev_density": {
+            "n": 49,
+            "mae": 9.327983376121512,
+            "median_ape_pct": 38.490378557637364,
+            "p90_ape_pct": 54.94583222673939,
+            "max_ape_pct": 60.93774248314735,
+            "median_signed_pct": 38.49037855763737
+          },
+          "power_law": {
+            "n": 49,
+            "mae": 12.551461459897665,
+            "median_ape_pct": 51.24549618043864,
+            "p90_ape_pct": 70.60870926965111,
+            "max_ape_pct": 76.14431335948831,
+            "median_signed_pct": 51.24549618043866
+          },
+          "family_calibrated_density_leave_one_box_out": {
+            "n": 49,
+            "mae": 3.9866619970534125,
+            "median_ape_pct": 13.540315236127448,
+            "p90_ape_pct": 23.370632089751226,
+            "max_ape_pct": 36.37641319820626,
+            "median_signed_pct": 7.346194979711829
+          }
+        }
+      },
+      "TDK all families (unique, 85 degC)": {
+        "rows": 509,
+        "rows_outside_development_C_or_U_range": 93,
+        "reference_mass_over_volume_median": 1.2055455093429777,
+        "volume": {
+          "physics": {
+            "n": 509,
+            "mae": 15.796436601884853,
+            "median_ape_pct": 18.777700285052536,
+            "p90_ape_pct": 54.28078805135252,
+            "max_ape_pct": 68.94602736567785,
+            "median_signed_pct": -12.934127077963986
+          },
+          "power_law": {
+            "n": 509,
+            "mae": 16.816033411193395,
+            "median_ape_pct": 20.210250083502892,
+            "p90_ape_pct": 53.951923746417705,
+            "max_ape_pct": 69.80026447654213,
+            "median_signed_pct": -11.744820570189674
+          }
+        },
+        "mass": {
+          "zero_shot_physics_dev_density": {
+            "n": 509,
+            "mae": 21.308158142606754,
+            "median_ape_pct": 28.331455774168866,
+            "p90_ape_pct": 60.3932505950847,
+            "max_ape_pct": 70.72085028509197,
+            "median_signed_pct": -28.331455774168866
+          },
+          "power_law": {
+            "n": 509,
+            "mae": 20.444638346537097,
+            "median_ape_pct": 24.055500250585833,
+            "p90_ape_pct": 59.47347587761295,
+            "max_ape_pct": 70.31482091195547,
+            "median_signed_pct": -23.293815042839395
+          },
+          "family_calibrated_density_leave_one_box_out": {
+            "n": 509,
+            "mae": 17.324289006200445,
+            "median_ape_pct": 19.95862081106886,
+            "p90_ape_pct": 54.32346685245923,
+            "max_ape_pct": 66.10114606881191,
+            "median_signed_pct": -15.380983562411165
+          }
+        }
+      },
+      "TDK B3277 families (unique, 85 degC)": {
+        "rows": 413,
+        "rows_outside_development_C_or_U_range": 68,
+        "reference_mass_over_volume_median": 1.2055455093429777,
+        "volume": {
+          "physics": {
+            "n": 413,
+            "mae": 8.54832042821256,
+            "median_ape_pct": 13.384027715694009,
+            "p90_ape_pct": 34.67804792546087,
+            "max_ape_pct": 45.072470480214186,
+            "median_signed_pct": -7.338260973936583
+          },
+          "power_law": {
+            "n": 413,
+            "mae": 9.676571464444745,
+            "median_ape_pct": 14.132320450355914,
+            "p90_ape_pct": 37.16998738266077,
+            "max_ape_pct": 51.86089406667425,
+            "median_signed_pct": -4.975301809095423
+          }
+        },
+        "mass": {
+          "zero_shot_physics_dev_density": {
+            "n": 413,
+            "mae": 13.233423171803892,
+            "median_ape_pct": 23.662695489359763,
+            "p90_ape_pct": 45.177527426431666,
+            "max_ape_pct": 55.663644519619446,
+            "median_signed_pct": -23.65645451990135
+          },
+          "power_law": {
+            "n": 413,
+            "mae": 12.435476669671413,
+            "median_ape_pct": 19.44089487316147,
+            "p90_ape_pct": 44.91590899911204,
+            "max_ape_pct": 59.713135824681416,
+            "median_signed_pct": -17.874939035897686
+          },
+          "family_calibrated_density_leave_one_box_out": {
+            "n": 413,
+            "mae": 9.535860429064398,
+            "median_ape_pct": 14.846314593405499,
+            "p90_ape_pct": 36.077823415910295,
+            "max_ape_pct": 46.93701603750234,
+            "median_signed_pct": -10.171779996596142
+          }
+        }
+      },
+      "TDK B3267_D_G_J_T": {
+        "rows": 96,
+        "rows_outside_development_C_or_U_range": 25,
+        "reference_mass_over_volume_median": 1.2004801920768309,
+        "volume": {
+          "physics": {
+            "n": 96,
+            "mae": 46.97843639070419,
+            "median_ape_pct": 54.71881410048456,
+            "p90_ape_pct": 62.9984344066534,
+            "max_ape_pct": 68.94602736567785,
+            "median_signed_pct": -54.71881410048455
+          },
+          "power_law": {
+            "n": 96,
+            "mae": 47.53059366126831,
+            "median_ape_pct": 54.15802593276864,
+            "p90_ape_pct": 63.63167985203019,
+            "max_ape_pct": 69.80026447654213,
+            "median_signed_pct": -54.15802593276864
+          }
+        },
+        "mass": {
+          "zero_shot_physics_dev_density": {
+            "n": 96,
+            "mae": 56.04634088158156,
+            "median_ape_pct": 60.7359244259265,
+            "p90_ape_pct": 65.75689279000278,
+            "max_ape_pct": 70.72085028509197,
+            "median_signed_pct": -60.73592442592649
+          },
+          "power_law": {
+            "n": 96,
+            "mae": 54.90071931055301,
+            "median_ape_pct": 59.71303497685834,
+            "p90_ape_pct": 65.76765140339782,
+            "max_ape_pct": 70.31482091195547,
+            "median_signed_pct": -59.71303497685834
+          },
+          "family_calibrated_density_leave_one_box_out": {
+            "n": 96,
+            "mae": 50.83075778075448,
+            "median_ape_pct": 54.71082519636319,
+            "p90_ape_pct": 60.24106548445172,
+            "max_ape_pct": 66.10114606881191,
+            "median_signed_pct": -54.71082519636319
+          }
+        }
+      },
+      "TDK B3277_D_E_G_J_T": {
+        "rows": 86,
+        "rows_outside_development_C_or_U_range": 3,
+        "reference_mass_over_volume_median": 1.1417368238957444,
+        "volume": {
+          "physics": {
+            "n": 86,
+            "mae": 11.843711375713466,
+            "median_ape_pct": 7.894429790029378,
+            "p90_ape_pct": 22.63633039950183,
+            "max_ape_pct": 34.19456598413632,
+            "median_signed_pct": -4.898566358902396
+          },
+          "power_law": {
+            "n": 86,
+            "mae": 16.679934520566274,
+            "median_ape_pct": 9.486376262955133,
+            "p90_ape_pct": 27.20943673564382,
+            "max_ape_pct": 37.53485497007737,
+            "median_signed_pct": -3.008275511400027
+          }
+        },
+        "mass": {
+          "zero_shot_physics_dev_density": {
+            "n": 86,
+            "mae": 19.275732293505676,
+            "median_ape_pct": 13.902185457453198,
+            "p90_ape_pct": 27.838238121054808,
+            "max_ape_pct": 33.8162678968649,
+            "median_signed_pct": -13.902185457453198
+          },
+          "power_law": {
+            "n": 86,
+            "mae": 19.782207019297438,
+            "median_ape_pct": 9.13445261697294,
+            "p90_ape_pct": 26.811743065515802,
+            "max_ape_pct": 38.95502402531351,
+            "median_signed_pct": -8.889976614356371
+          },
+          "family_calibrated_density_leave_one_box_out": {
+            "n": 86,
+            "mae": 12.358791469109768,
+            "median_ape_pct": 7.601404727647854,
+            "p90_ape_pct": 21.453614641556268,
+            "max_ape_pct": 26.82358070219125,
+            "median_signed_pct": -5.112773397719566
+          }
+        }
+      },
+      "TDK B3277_H/M": {
+        "rows": 197,
+        "rows_outside_development_C_or_U_range": 65,
+        "reference_mass_over_volume_median": 1.2825201765293932,
+        "volume": {
+          "physics": {
+            "n": 197,
+            "mae": 8.54472945535046,
+            "median_ape_pct": 14.495482562768656,
+            "p90_ape_pct": 36.35103236678957,
+            "max_ape_pct": 44.26400114009264,
+            "median_signed_pct": -13.030695722360674
+          },
+          "power_law": {
+            "n": 197,
+            "mae": 8.938540594134459,
+            "median_ape_pct": 13.770876909999025,
+            "p90_ape_pct": 40.36175216896025,
+            "max_ape_pct": 49.26047833671959,
+            "median_signed_pct": -10.984481587689753
+          }
+        },
+        "mass": {
+          "zero_shot_physics_dev_density": {
+            "n": 197,
+            "mae": 14.099592911145004,
+            "median_ape_pct": 30.384221141709794,
+            "p90_ape_pct": 48.22850266405392,
+            "max_ape_pct": 55.663644519619446,
+            "median_signed_pct": -30.3842211417098
+          },
+          "power_law": {
+            "n": 197,
+            "mae": 12.5404381983173,
+            "median_ape_pct": 25.01623293461723,
+            "p90_ape_pct": 48.84308899407406,
+            "max_ape_pct": 59.713135824681416,
+            "median_signed_pct": -25.016232934617232
+          },
+          "family_calibrated_density_leave_one_box_out": {
+            "n": 197,
+            "mae": 8.645067961504218,
+            "median_ape_pct": 16.597006881416206,
+            "p90_ape_pct": 38.14134658487925,
+            "max_ape_pct": 46.93701603750234,
+            "median_signed_pct": -16.32248154198611
+          }
+        }
+      },
+      "TDK B3277_P": {
+        "rows": 41,
+        "rows_outside_development_C_or_U_range": 0,
+        "reference_mass_over_volume_median": 1.2004801920768309,
+        "volume": {
+          "physics": {
+            "n": 41,
+            "mae": 10.288460589809876,
+            "median_ape_pct": 26.091531710226523,
+            "p90_ape_pct": 36.03864885064672,
+            "max_ape_pct": 38.70466911204626,
+            "median_signed_pct": -26.091531710226523
+          },
+          "power_law": {
+            "n": 41,
+            "mae": 9.044052071879536,
+            "median_ape_pct": 24.193730939554833,
+            "p90_ape_pct": 32.286186358194435,
+            "max_ape_pct": 35.28342818022263,
+            "median_signed_pct": -24.193730939554836
+          }
+        },
+        "mass": {
+          "zero_shot_physics_dev_density": {
+            "n": 41,
+            "mae": 16.217839420109893,
+            "median_ape_pct": 38.861427243731924,
+            "p90_ape_pct": 46.28285498750442,
+            "max_ape_pct": 49.935196266673245,
+            "median_signed_pct": -38.861427243731924
+          },
+          "power_law": {
+            "n": 41,
+            "mae": 13.597451097281626,
+            "median_ape_pct": 33.69873011920161,
+            "p90_ape_pct": 45.01131309106327,
+            "max_ape_pct": 46.683545269817785,
+            "median_signed_pct": -33.69873011920161
+          },
+          "family_calibrated_density_leave_one_box_out": {
+            "n": 41,
+            "mae": 11.6114150821277,
+            "median_ape_pct": 28.345984049022437,
+            "p90_ape_pct": 37.42130191970309,
+            "max_ape_pct": 41.820721395773894,
+            "median_signed_pct": -28.345984049022434
+          }
+        }
+      },
+      "TDK B3277_X_Y_Z": {
+        "rows": 89,
+        "rows_outside_development_C_or_U_range": 0,
+        "reference_mass_over_volume_median": 1.2055455093429777,
+        "volume": {
+          "physics": {
+            "n": 89,
+            "mae": 4.570321029822293,
+            "median_ape_pct": 13.51067726078192,
+            "p90_ape_pct": 31.256341970052137,
+            "max_ape_pct": 45.072470480214186,
+            "median_signed_pct": 12.624654182176464
+          },
+          "power_law": {
+            "n": 89,
+            "mae": 4.834281056802593,
+            "median_ape_pct": 16.105111957889836,
+            "p90_ape_pct": 37.08450605855301,
+            "max_ape_pct": 51.86089406667425,
+            "median_signed_pct": 15.901353380563554
+          }
+        },
+        "mass": {
+          "zero_shot_physics_dev_density": {
+            "n": 89,
+            "mae": 4.102691831387046,
+            "median_ape_pct": 9.705579144596292,
+            "p90_ape_pct": 23.883144782685594,
+            "max_ape_pct": 37.448733543029796,
+            "median_signed_pct": -4.795864385886772
+          },
+          "power_law": {
+            "n": 89,
+            "mae": 4.568766751209656,
+            "median_ape_pct": 11.525890389458993,
+            "p90_ape_pct": 27.494833901774165,
+            "max_ape_pct": 38.770435907218385,
+            "median_signed_pct": 3.6501540893715934
+          },
+          "family_calibrated_density_leave_one_box_out": {
+            "n": 89,
+            "mae": 7.823684090748198,
+            "median_ape_pct": 14.212696216581843,
+            "p90_ape_pct": 32.44535524635956,
+            "max_ape_pct": 46.8407953884097,
+            "median_signed_pct": 11.428326190869242
+          }
+        }
+      }
+    }
+  }
+}

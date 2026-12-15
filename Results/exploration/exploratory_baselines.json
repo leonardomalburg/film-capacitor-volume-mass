@@ -1,0 +1,82 @@
+{
+  "purpose": "Exploratory leave-one-series-out comparisons within Vishay development data",
+  "inputs": [
+    "capacitance_uF",
+    "rated_voltage_V"
+  ],
+  "targets": [
+    "mass_g",
+    "body_volume_cm3"
+  ],
+  "reserved": {
+    "vishay_MKP1848S_rows": 49,
+    "checked_TDK_rows": 775
+  },
+  "development_rows": 334,
+  "folds": [
+    {
+      "held_out_series": "MKP1848C",
+      "train_rows": 148,
+      "test_rows": 186,
+      "test_rows_with_seen_input_pair": 71,
+      "test_rows_with_seen_package": 163,
+      "targets": {
+        "mass_g": {
+          "median_baseline": {
+            "mae": 53.68279569892473,
+            "median_absolute_percentage_error": 64.35185185185185
+          },
+          "power_law_regression": {
+            "mae": 13.821430201983192,
+            "median_absolute_percentage_error": 20.708371007666404
+          }
+        },
+        "body_volume_cm3": {
+          "median_baseline": {
+            "mae": 49.993811827957,
+            "median_absolute_percentage_error": 60.3319806763285
+          },
+          "power_law_regression": {
+            "mae": 11.194597326614568,
+            "median_absolute_percentage_error": 18.85206655007159
+          }
+        }
+      }
+    },
+    {
+      "held_out_series": "MKP1848",
+      "train_rows": 186,
+      "test_rows": 148,
+      "test_rows_with_seen_input_pair": 65,
+      "test_rows_with_seen_package": 148,
+      "targets": {
+        "mass_g": {
+          "median_baseline": {
+            "mae": 32.62162162162162,
+            "median_absolute_percentage_error": 55.24553571428572
+          },
+          "power_law_regression": {
+            "mae": 9.329517468220565,
+            "median_absolute_percentage_error": 15.50181334971279
+          }
+        },
+        "body_volume_cm3": {
+          "median_baseline": {
+            "mae": 29.366106418918914,
+            "median_absolute_percentage_error": 57.052434025902734
+          },
+          "power_law_regression": {
+            "mae": 7.505347507716397,
+            "median_absolute_percentage_error": 12.977220148667467
+          }
+        }
+      }
+    }
+  ],
+  "caveats": [
+    "Development comparison only; reserved sets were not evaluated.",
+    "Repeated specifications and packages may cross series.",
+    "Vishay source rows follow existing collection and user confirmations; full independent audit is pending.",
+    "TDK weights are approximate chart-based values and are reserved."
+  ]
+}

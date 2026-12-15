@@ -1,0 +1,96 @@
+{
+  "Vishay MKP1848/C dev, out-of-fold (unseen specs)": {
+    "rows": 328,
+    "volume_tolerance_band_pct": {
+      "median_minus": 7.947181964573269,
+      "median_plus": 5.69242236024845,
+      "smallest_box_minus_plus": [
+        10.914656432748549,
+        7.769097222222232
+      ],
+      "largest_box_minus_plus": [
+        5.571038321121291,
+        4.086956521739138
+      ]
+    },
+    "models": {
+      "power_law": {
+        "volume_within_datasheet_dimension_tolerance_pct_of_parts": 33.84146341463415,
+        "mass_within_10pct": 34.146341463414636,
+        "mass_within_20pct": 64.32926829268293,
+        "mass_within_30pct": 82.6219512195122
+      },
+      "physics": {
+        "volume_within_datasheet_dimension_tolerance_pct_of_parts": 33.23170731707317,
+        "mass_within_10pct": 36.58536585365854,
+        "mass_within_20pct": 67.07317073170732,
+        "mass_within_30pct": 85.67073170731707
+      },
+      "curved_energy": {
+        "volume_within_datasheet_dimension_tolerance_pct_of_parts": 32.926829268292686,
+        "mass_within_10pct": 37.5,
+        "mass_within_20pct": 64.9390243902439,
+        "mass_within_30pct": 83.84146341463415
+      }
+    }
+  },
+  "Vishay MKP1848S held out": {
+    "rows": 49,
+    "volume_tolerance_band_pct": {
+      "median_minus": 10.1682268348935,
+      "median_plus": 6.656521739130428,
+      "smallest_box_minus_plus": [
+        12.263374485596723,
+        8.316205533596843
+      ],
+      "largest_box_minus_plus": [
+        7.9999999999999964,
+        4.158338232412295
+      ]
+    },
+    "models": {
+      "power_law": {
+        "volume_within_datasheet_dimension_tolerance_pct_of_parts": 20.408163265306122,
+        "mass_within_10pct": 4.081632653061225,
+        "mass_within_20pct": 16.3265306122449,
+        "mass_within_30pct": 20.408163265306122
+      },
+      "physics": {
+        "volume_within_datasheet_dimension_tolerance_pct_of_parts": 36.734693877551024,
+        "mass_within_10pct": 14.285714285714285,
+        "mass_within_20pct": 24.489795918367346,
+        "mass_within_30pct": 36.734693877551024
+      },
+      "physics_family_density": {
+        "volume_within_datasheet_dimension_tolerance_pct_of_parts": 36.734693877551024,
+        "mass_within_10pct": 34.69387755102041,
+        "mass_within_20pct": 79.59183673469387,
+        "mass_within_30pct": 97.95918367346938
+      }
+    }
+  },
+  "TDK B3277 families held out, unique rows, 85 degC (chart mass +/-30 %)": {
+    "rows": 413,
+    "models": {
+      "power_law": {
+        "volume_at_or_below_max_box_pct": 62.469733656174334,
+        "volume_within_10pct_of_max_box": 37.77239709443099,
+        "mass_within_chart_pm30pct": 71.67070217917676
+      },
+      "physics": {
+        "volume_at_or_below_max_box_pct": 66.34382566585957,
+        "volume_within_10pct_of_max_box": 38.7409200968523,
+        "mass_within_chart_pm30pct": 64.64891041162227
+      },
+      "physics_family_density": {
+        "volume_at_or_below_max_box_pct": 66.34382566585957,
+        "volume_within_10pct_of_max_box": 38.7409200968523,
+        "mass_within_chart_pm30pct": 80.62953995157385
+      }
+    }
+  },
+  "empirical_same_box_mass_scatter_pct": {
+    "median": 2.9857397504456262,
+    "p90": 8.333333333333337
+  }
+}

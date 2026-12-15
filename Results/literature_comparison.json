@@ -1,0 +1,208 @@
+{
+  "published_models": {
+    "Brooks2024_film_mean_D": 1.26,
+    "Brooks2024_film_power": "D = 1.15 Vr^-0.0411 C^-0.0222 (V, F)",
+    "Zou_PP_mean_D": 1.1,
+    "Zou_PP_power": "D = 0.934 Vr^-0.0207 C^-0.0250 (V, F)",
+    "MIT_energy_density_J_per_cm3": 0.1
+  },
+  "mass_from_known_volume": {
+    "This project: family density (leave-one-box-out)": {
+      "Vishay": {
+        "n": 377,
+        "mpe_pct": 6.730703564455871,
+        "median_ape_pct": 5.448440698853474,
+        "p90_ape_pct": 14.297204620385974
+      },
+      "TDK": {
+        "n": 509,
+        "mpe_pct": 9.91793254122415,
+        "median_ape_pct": 8.374524206446344,
+        "p90_ape_pct": 20.689241178003105
+      },
+      "all": {
+        "n": 886,
+        "mpe_pct": 8.561741430341936,
+        "median_ape_pct": 6.501720243731968,
+        "p90_ape_pct": 18.0663108704773
+      }
+    },
+    "Brooks 2024 power fit (film)": {
+      "Vishay": {
+        "n": 377,
+        "mpe_pct": 12.49224217065073,
+        "median_ape_pct": 7.346457433593079,
+        "p90_ape_pct": 33.22942122752499
+      },
+      "TDK": {
+        "n": 509,
+        "mpe_pct": 10.11274231581791,
+        "median_ape_pct": 8.789449655936831,
+        "p90_ape_pct": 17.961803618435813
+      },
+      "all": {
+        "n": 886,
+        "mpe_pct": 11.125238303709526,
+        "median_ape_pct": 8.478714341453653,
+        "p90_ape_pct": 23.663983499333707
+      }
+    },
+    "Brooks 2024 mean fit (film, 1.26)": {
+      "Vishay": {
+        "n": 377,
+        "mpe_pct": 23.553276962150253,
+        "median_ape_pct": 18.609049999999993,
+        "p90_ape_pct": 50.82199999999999
+      },
+      "TDK": {
+        "n": 509,
+        "mpe_pct": 10.583092923248008,
+        "median_ape_pct": 8.316099999999993,
+        "p90_ape_pct": 22.571147540983617
+      },
+      "all": {
+        "n": 886,
+        "mpe_pct": 16.10200870503824,
+        "median_ape_pct": 14.913281250000004,
+        "p90_ape_pct": 27.538090909090904
+      }
+    },
+    "Zou power fit (PP film)": {
+      "Vishay": {
+        "n": 377,
+        "mpe_pct": 10.797213853275114,
+        "median_ape_pct": 6.354228596016965,
+        "p90_ape_pct": 27.66938802192145
+      },
+      "TDK": {
+        "n": 509,
+        "mpe_pct": 11.621212419240942,
+        "median_ape_pct": 11.62808745338979,
+        "p90_ape_pct": 20.922030930568773
+      },
+      "all": {
+        "n": 886,
+        "mpe_pct": 11.2705945192758,
+        "median_ape_pct": 10.166236040704945,
+        "p90_ape_pct": 24.907487438301473
+      }
+    },
+    "Zou mean fit (PP film, 1.10)": {
+      "Vishay": {
+        "n": 377,
+        "mpe_pct": 11.143068114276327,
+        "median_ape_pct": 6.373355263157898,
+        "p90_ape_pct": 31.669999999999998
+      },
+      "TDK": {
+        "n": 509,
+        "mpe_pct": 11.820253107129696,
+        "median_ape_pct": 8.75499999999999,
+        "p90_ape_pct": 23.769999999999992
+      },
+      "all": {
+        "n": 886,
+        "mpe_pct": 11.532105542450553,
+        "median_ape_pct": 8.428571428571452,
+        "p90_ape_pct": 25.71906249999999
+      }
+    }
+  },
+  "best_constant_energy_density_J_per_cm3_in_sample": 0.09824974053496738,
+  "volume_from_C_U": {
+    "Vishay": {
+      "This project (validated scenario)": {
+        "n": 377,
+        "mpe_pct": 14.54504776663127,
+        "median_ape_pct": 12.032154451295973,
+        "p90_ape_pct": 30.549942546583875
+      },
+      "Constant energy density, best fit 0.098 J/cm3 (in-sample)": {
+        "n": 377,
+        "mpe_pct": 39.89465724593155,
+        "median_ape_pct": 34.78739113384961,
+        "p90_ape_pct": 81.87900670365102
+      },
+      "Constant energy density 0.1 J/cm3 [MIT]": {
+        "n": 377,
+        "mpe_pct": 38.38730281515482,
+        "median_ape_pct": 33.56418501113034,
+        "p90_ape_pct": 78.88198757763976
+      }
+    },
+    "TDK": {
+      "This project (validated scenario)": {
+        "n": 509,
+        "mpe_pct": 11.757104815936808,
+        "median_ape_pct": 9.550455541460046,
+        "p90_ape_pct": 24.978639056627767
+      },
+      "Constant energy density, best fit 0.098 J/cm3 (in-sample)": {
+        "n": 509,
+        "mpe_pct": 33.395662665361286,
+        "median_ape_pct": 29.808212408120728,
+        "p90_ape_pct": 68.52266347462448
+      },
+      "Constant energy density 0.1 J/cm3 [MIT]": {
+        "n": 509,
+        "mpe_pct": 32.848031960240945,
+        "median_ape_pct": 28.57142857142856,
+        "p90_ape_pct": 66.91405101570676
+      }
+    },
+    "WIMA": {
+      "This project (validated scenario)": {
+        "n": 316,
+        "mpe_pct": 16.065004322994326,
+        "median_ape_pct": 14.132528723049932,
+        "p90_ape_pct": 30.862150140738173
+      },
+      "Constant energy density, best fit 0.098 J/cm3 (in-sample)": {
+        "n": 316,
+        "mpe_pct": 29.920705670263636,
+        "median_ape_pct": 26.865233096482108,
+        "p90_ape_pct": 57.400858051289795
+      },
+      "Constant energy density 0.1 J/cm3 [MIT]": {
+        "n": 316,
+        "mpe_pct": 28.918575021247204,
+        "median_ape_pct": 26.53438848429337,
+        "p90_ape_pct": 55.288915983791995
+      }
+    },
+    "KEMET": {
+      "This project (validated scenario)": {
+        "n": 122,
+        "mpe_pct": 14.681242334735186,
+        "median_ape_pct": 12.176540929201956,
+        "p90_ape_pct": 29.350796595694558
+      },
+      "Constant energy density, best fit 0.098 J/cm3 (in-sample)": {
+        "n": 122,
+        "mpe_pct": 24.703487320674515,
+        "median_ape_pct": 21.205747486046423,
+        "p90_ape_pct": 54.88479889605317
+      },
+      "Constant energy density 0.1 J/cm3 [MIT]": {
+        "n": 122,
+        "mpe_pct": 23.37296435353894,
+        "median_ape_pct": 19.51947417063694,
+        "p90_ape_pct": 52.173913043478265
+      }
+    }
+  },
+  "mass_from_C_U": {
+    "This project: volume x family density": {
+      "n": 886,
+      "mpe_pct": 13.891732620514679,
+      "median_ape_pct": 11.417743979721173,
+      "p90_ape_pct": 28.532388663967616
+    },
+    "This project volume x Brooks 2024 power-fit density": {
+      "n": 886,
+      "mpe_pct": 16.57184662805497,
+      "median_ape_pct": 12.670539843836831,
+      "p90_ape_pct": 35.26973714990199
+    }
+  }
+}

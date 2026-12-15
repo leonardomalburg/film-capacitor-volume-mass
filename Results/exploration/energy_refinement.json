@@ -1,0 +1,144 @@
+{
+  "inputs": "capacitance in microfarads, rated voltage in volts",
+  "note": "Development comparison, not final performance. No reserved data was used.",
+  "models": {
+    "energy_power": "log volume linear in log energy; log mass linear in log predicted volume",
+    "curved_energy_voltage": "log volume ridge regression using standardized log energy, its square, and standardized log voltage; log mass linear in log predicted volume",
+    "regularization": "fixed Ridge alpha=1, no hyperparameter tuning",
+    "mass_model": "log mass vs log reference volume fitted on training, predicted volume used in test"
+  },
+  "grouping": {
+    "electrical_specifications": {
+      "groups": 228,
+      "folds": [
+        {
+          "fold": 1,
+          "train_rows": 267,
+          "test_rows": 67,
+          "energy_power_exponent": 0.754935810549829,
+          "mass_volume_log_exponent": 1.0030035434319664
+        },
+        {
+          "fold": 2,
+          "train_rows": 267,
+          "test_rows": 67,
+          "energy_power_exponent": 0.766877301945902,
+          "mass_volume_log_exponent": 1.0128718512513113
+        },
+        {
+          "fold": 3,
+          "train_rows": 267,
+          "test_rows": 67,
+          "energy_power_exponent": 0.7547610810426955,
+          "mass_volume_log_exponent": 1.0114564461225977
+        },
+        {
+          "fold": 4,
+          "train_rows": 267,
+          "test_rows": 67,
+          "energy_power_exponent": 0.7611216277308507,
+          "mass_volume_log_exponent": 1.0043351755485177
+        },
+        {
+          "fold": 5,
+          "train_rows": 268,
+          "test_rows": 66,
+          "energy_power_exponent": 0.7632364572136237,
+          "mass_volume_log_exponent": 1.0089687863078132
+        }
+      ],
+      "pooled_metrics": {
+        "mass_g": {
+          "energy_power": {
+            "mae": 13.456414319972827,
+            "median_absolute_percentage_error": 19.590421721056995,
+            "p90_absolute_percentage_error": 44.29532104928386
+          },
+          "curved_energy_voltage": {
+            "mae": 11.003751003255609,
+            "median_absolute_percentage_error": 15.516149651547131,
+            "p90_absolute_percentage_error": 37.59210023465268
+          }
+        },
+        "body_volume_cm3": {
+          "energy_power": {
+            "mae": 10.822309692058667,
+            "median_absolute_percentage_error": 16.84503486356983,
+            "p90_absolute_percentage_error": 40.77813555747206
+          },
+          "curved_energy_voltage": {
+            "mae": 7.401099244863218,
+            "median_absolute_percentage_error": 11.415322832338381,
+            "p90_absolute_percentage_error": 29.613757542391838
+          }
+        }
+      }
+    },
+    "body_dimensions": {
+      "groups": 18,
+      "folds": [
+        {
+          "fold": 1,
+          "train_rows": 270,
+          "test_rows": 64,
+          "energy_power_exponent": 0.7635486155097271,
+          "mass_volume_log_exponent": 1.004982015947641
+        },
+        {
+          "fold": 2,
+          "train_rows": 264,
+          "test_rows": 70,
+          "energy_power_exponent": 0.7540290128505718,
+          "mass_volume_log_exponent": 1.0152199170327285
+        },
+        {
+          "fold": 3,
+          "train_rows": 271,
+          "test_rows": 63,
+          "energy_power_exponent": 0.7576268960423282,
+          "mass_volume_log_exponent": 1.0144947395600417
+        },
+        {
+          "fold": 4,
+          "train_rows": 265,
+          "test_rows": 69,
+          "energy_power_exponent": 0.7820227248568096,
+          "mass_volume_log_exponent": 0.9941077518749284
+        },
+        {
+          "fold": 5,
+          "train_rows": 266,
+          "test_rows": 68,
+          "energy_power_exponent": 0.7460088290389014,
+          "mass_volume_log_exponent": 1.009766607059172
+        }
+      ],
+      "pooled_metrics": {
+        "mass_g": {
+          "energy_power": {
+            "mae": 13.332097048614848,
+            "median_absolute_percentage_error": 19.299693179667948,
+            "p90_absolute_percentage_error": 45.237279900564346
+          },
+          "curved_energy_voltage": {
+            "mae": 11.12175980707859,
+            "median_absolute_percentage_error": 15.16083351943219,
+            "p90_absolute_percentage_error": 36.97305231543614
+          }
+        },
+        "body_volume_cm3": {
+          "energy_power": {
+            "mae": 11.04875609183907,
+            "median_absolute_percentage_error": 17.24609687679405,
+            "p90_absolute_percentage_error": 41.055677660096535
+          },
+          "curved_energy_voltage": {
+            "mae": 7.395179423391087,
+            "median_absolute_percentage_error": 11.870115555048333,
+            "p90_absolute_percentage_error": 29.594995398688628
+          }
+        }
+      }
+    }
+  }
+}

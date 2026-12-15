@@ -1,0 +1,270 @@
+{
+  "note": "Size groups use reference volume only for diagnosis. Known-volume predictions answer a different use case and are not an early-design score.",
+  "reserved_sets": "MKP1848S and TDK are not used",
+  "bins": {
+    "electrical_specifications": [
+      {
+        "reference_volume_cm3": "0 to 15",
+        "n": 52,
+        "unique_packages": 4,
+        "effective_density_median": 1.0964912280701753,
+        "effective_density_min": 0.875,
+        "effective_density_max": 1.2175324675324675,
+        "curved_mass": {
+          "mae": 1.7384591970076433,
+          "median_absolute_percentage_error": 17.785233277112237,
+          "median_signed_percentage_error": 7.783552468451563,
+          "p90_absolute_percentage_error": 39.78677237393439
+        },
+        "curved_volume": {
+          "mae": 1.4711203282180008,
+          "median_absolute_percentage_error": 14.201700279193386,
+          "median_signed_percentage_error": 11.695041943289997,
+          "p90_absolute_percentage_error": 38.19617146182529
+        },
+        "known_volume_mass_diagnostic": {
+          "mae": 0.6825906167009106,
+          "median_absolute_percentage_error": 6.670012073843878,
+          "median_signed_percentage_error": -3.7918871706136947,
+          "p90_absolute_percentage_error": 13.00068412617489
+        }
+      },
+      {
+        "reference_volume_cm3": "15 to 30",
+        "n": 88,
+        "unique_packages": 4,
+        "effective_density_median": 1.0320660522273426,
+        "effective_density_min": 0.8928571428571429,
+        "effective_density_max": 1.2747762502102495,
+        "curved_mass": {
+          "mae": 4.706940661825313,
+          "median_absolute_percentage_error": 16.602429435291697,
+          "median_signed_percentage_error": 7.095699562848626,
+          "p90_absolute_percentage_error": 43.85641747965577
+        },
+        "curved_volume": {
+          "mae": 3.2709336336471413,
+          "median_absolute_percentage_error": 11.796215341148775,
+          "median_signed_percentage_error": 0.44157982040535537,
+          "p90_absolute_percentage_error": 29.01840437582691
+        },
+        "known_volume_mass_diagnostic": {
+          "mae": 1.6273727850796151,
+          "median_absolute_percentage_error": 5.932181132656944,
+          "median_signed_percentage_error": 2.8582252495660456,
+          "p90_absolute_percentage_error": 15.387952636066366
+        }
+      },
+      {
+        "reference_volume_cm3": "30 to 60",
+        "n": 62,
+        "unique_packages": 3,
+        "effective_density_median": 1.0642734895226589,
+        "effective_density_min": 0.9700176366843033,
+        "effective_density_max": 1.3227513227513228,
+        "curved_mass": {
+          "mae": 6.828744168804814,
+          "median_absolute_percentage_error": 12.6549477333513,
+          "median_signed_percentage_error": -0.8643145407216862,
+          "p90_absolute_percentage_error": 24.951173176688368
+        },
+        "curved_volume": {
+          "mae": 5.422594213476578,
+          "median_absolute_percentage_error": 9.975936307443648,
+          "median_signed_percentage_error": 0.9809236366257569,
+          "p90_absolute_percentage_error": 23.049746314454268
+        },
+        "known_volume_mass_diagnostic": {
+          "mae": 1.9702322557513465,
+          "median_absolute_percentage_error": 2.8295388669565624,
+          "median_signed_percentage_error": 0.2364671903917378,
+          "p90_absolute_percentage_error": 6.9809540946895785
+        }
+      },
+      {
+        "reference_volume_cm3": "60 to 120",
+        "n": 119,
+        "unique_packages": 5,
+        "effective_density_median": 1.0821256038647342,
+        "effective_density_min": 0.8354218880534671,
+        "effective_density_max": 1.4840579710144928,
+        "curved_mass": {
+          "mae": 15.690513052020156,
+          "median_absolute_percentage_error": 16.25657966203924,
+          "median_signed_percentage_error": -5.087662430424914,
+          "p90_absolute_percentage_error": 33.190583113416814
+        },
+        "curved_volume": {
+          "mae": 11.627492305648564,
+          "median_absolute_percentage_error": 10.355319916629966,
+          "median_signed_percentage_error": -1.421778661101664,
+          "p90_absolute_percentage_error": 29.080016131497278
+        },
+        "known_volume_mass_diagnostic": {
+          "mae": 6.514252285923568,
+          "median_absolute_percentage_error": 5.592286334044118,
+          "median_signed_percentage_error": -0.7029250562220974,
+          "p90_absolute_percentage_error": 14.560544721172567
+        }
+      },
+      {
+        "reference_volume_cm3": "120 to inf",
+        "n": 13,
+        "unique_packages": 2,
+        "effective_density_median": 1.0579795246240649,
+        "effective_density_min": 0.7388731669668125,
+        "effective_density_max": 1.2513506560329304,
+        "curved_mass": {
+          "mae": 67.6991528420039,
+          "median_absolute_percentage_error": 10.848861306283153,
+          "median_signed_percentage_error": 2.1221369056344903,
+          "p90_absolute_percentage_error": 37.45002921529335
+        },
+        "curved_volume": {
+          "mae": 29.827254257561773,
+          "median_absolute_percentage_error": 7.017846067594971,
+          "median_signed_percentage_error": -1.2854125869485686,
+          "p90_absolute_percentage_error": 19.039916174768216
+        },
+        "known_volume_mass_diagnostic": {
+          "mae": 46.94108979491594,
+          "median_absolute_percentage_error": 3.590148744872892,
+          "median_signed_percentage_error": 2.9459455653101907,
+          "p90_absolute_percentage_error": 31.26789864429977
+        }
+      }
+    ],
+    "body_dimensions": [
+      {
+        "reference_volume_cm3": "0 to 15",
+        "n": 52,
+        "unique_packages": 4,
+        "effective_density_median": 1.0964912280701753,
+        "effective_density_min": 0.875,
+        "effective_density_max": 1.2175324675324675,
+        "curved_mass": {
+          "mae": 1.8216328592738251,
+          "median_absolute_percentage_error": 18.70986140739934,
+          "median_signed_percentage_error": 8.128226288877697,
+          "p90_absolute_percentage_error": 38.92146681861541
+        },
+        "curved_volume": {
+          "mae": 1.5470963736997196,
+          "median_absolute_percentage_error": 17.452739373423896,
+          "median_signed_percentage_error": 8.333629623298378,
+          "p90_absolute_percentage_error": 42.294212352155164
+        },
+        "known_volume_mass_diagnostic": {
+          "mae": 0.7278418112320827,
+          "median_absolute_percentage_error": 7.318098515820718,
+          "median_signed_percentage_error": -1.6250763604976755,
+          "p90_absolute_percentage_error": 14.73731704797081
+        }
+      },
+      {
+        "reference_volume_cm3": "15 to 30",
+        "n": 88,
+        "unique_packages": 4,
+        "effective_density_median": 1.0320660522273426,
+        "effective_density_min": 0.8928571428571429,
+        "effective_density_max": 1.2747762502102495,
+        "curved_mass": {
+          "mae": 4.761682044256893,
+          "median_absolute_percentage_error": 16.51742541274503,
+          "median_signed_percentage_error": 7.6821354619161175,
+          "p90_absolute_percentage_error": 43.58914665589085
+        },
+        "curved_volume": {
+          "mae": 3.307679613923695,
+          "median_absolute_percentage_error": 12.221034901216903,
+          "median_signed_percentage_error": 1.1114087595755284,
+          "p90_absolute_percentage_error": 29.743961356576254
+        },
+        "known_volume_mass_diagnostic": {
+          "mae": 1.6828191270202995,
+          "median_absolute_percentage_error": 6.023751237616943,
+          "median_signed_percentage_error": 3.558082604183991,
+          "p90_absolute_percentage_error": 15.479256344778458
+        }
+      },
+      {
+        "reference_volume_cm3": "30 to 60",
+        "n": 62,
+        "unique_packages": 3,
+        "effective_density_median": 1.0642734895226589,
+        "effective_density_min": 0.9700176366843033,
+        "effective_density_max": 1.3227513227513228,
+        "curved_mass": {
+          "mae": 6.821256030135927,
+          "median_absolute_percentage_error": 12.533042990518679,
+          "median_signed_percentage_error": -2.204641411502155,
+          "p90_absolute_percentage_error": 25.190396021625755
+        },
+        "curved_volume": {
+          "mae": 5.273555303064905,
+          "median_absolute_percentage_error": 10.223673736080292,
+          "median_signed_percentage_error": -0.09900705888488243,
+          "p90_absolute_percentage_error": 23.74071361261941
+        },
+        "known_volume_mass_diagnostic": {
+          "mae": 1.9707354547970808,
+          "median_absolute_percentage_error": 3.2539702288516907,
+          "median_signed_percentage_error": 0.550790966190912,
+          "p90_absolute_percentage_error": 7.1436272237322225
+        }
+      },
+      {
+        "reference_volume_cm3": "60 to 120",
+        "n": 119,
+        "unique_packages": 5,
+        "effective_density_median": 1.0821256038647342,
+        "effective_density_min": 0.8354218880534671,
+        "effective_density_max": 1.4840579710144928,
+        "curved_mass": {
+          "mae": 16.022382405207388,
+          "median_absolute_percentage_error": 15.690057920566364,
+          "median_signed_percentage_error": -5.324417679346515,
+          "p90_absolute_percentage_error": 33.44817440035402
+        },
+        "curved_volume": {
+          "mae": 11.940620088067929,
+          "median_absolute_percentage_error": 11.611586710526108,
+          "median_signed_percentage_error": -2.059355884167967,
+          "p90_absolute_percentage_error": 28.911085802746683
+        },
+        "known_volume_mass_diagnostic": {
+          "mae": 6.863431914032732,
+          "median_absolute_percentage_error": 6.178835825226762,
+          "median_signed_percentage_error": -1.4842541355266852,
+          "p90_absolute_percentage_error": 15.01692717464892
+        }
+      },
+      {
+        "reference_volume_cm3": "120 to inf",
+        "n": 13,
+        "unique_packages": 2,
+        "effective_density_median": 1.0579795246240649,
+        "effective_density_min": 0.7388731669668125,
+        "effective_density_max": 1.2513506560329304,
+        "curved_mass": {
+          "mae": 67.0256512999459,
+          "median_absolute_percentage_error": 10.230104086069531,
+          "median_signed_percentage_error": -4.8325288957174415,
+          "p90_absolute_percentage_error": 42.13420726953447
+        },
+        "curved_volume": {
+          "mae": 26.966991591141923,
+          "median_absolute_percentage_error": 4.275295562353168,
+          "median_signed_percentage_error": -1.911155012674472,
+          "p90_absolute_percentage_error": 20.22594216804845
+        },
+        "known_volume_mass_diagnostic": {
+          "mae": 46.09621918952022,
+          "median_absolute_percentage_error": 6.442890796633197,
+          "median_signed_percentage_error": -0.3020766790376925,
+          "p90_absolute_percentage_error": 31.469619332074387
+        }
+      }
+    ]
+  }
+}

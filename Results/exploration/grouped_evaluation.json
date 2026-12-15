@@ -1,0 +1,173 @@
+{
+  "development_rows": 334,
+  "reserved_sets": "MKP1848S and checked TDK parts are not used in this analysis",
+  "models": {
+    "median": "training median",
+    "power_law": "linear least squares on log(C), log(V), and log(target)",
+    "nearest_neighbors": "geometric mean of five closest training targets, with training-only standardization of log(C) and log(V)"
+  },
+  "grouping": {
+    "electrical_specifications": {
+      "groups": 228,
+      "folds": [
+        {
+          "fold": 1,
+          "train_rows": 267,
+          "test_rows": 67,
+          "test_rows_with_seen_input_pair": 0,
+          "test_rows_with_seen_package": 67,
+          "test_rows_outside_training_input_range": 0
+        },
+        {
+          "fold": 2,
+          "train_rows": 267,
+          "test_rows": 67,
+          "test_rows_with_seen_input_pair": 0,
+          "test_rows_with_seen_package": 67,
+          "test_rows_outside_training_input_range": 0
+        },
+        {
+          "fold": 3,
+          "train_rows": 267,
+          "test_rows": 67,
+          "test_rows_with_seen_input_pair": 0,
+          "test_rows_with_seen_package": 67,
+          "test_rows_outside_training_input_range": 0
+        },
+        {
+          "fold": 4,
+          "train_rows": 267,
+          "test_rows": 67,
+          "test_rows_with_seen_input_pair": 0,
+          "test_rows_with_seen_package": 67,
+          "test_rows_outside_training_input_range": 1
+        },
+        {
+          "fold": 5,
+          "train_rows": 268,
+          "test_rows": 66,
+          "test_rows_with_seen_input_pair": 0,
+          "test_rows_with_seen_package": 66,
+          "test_rows_outside_training_input_range": 0
+        }
+      ],
+      "pooled_out_of_fold_metrics": {
+        "mass_g": {
+          "median": {
+            "mae": 43.862275449101794,
+            "median_absolute_percentage_error": 56.666666666666664,
+            "p90_absolute_percentage_error": 330.45454545454544
+          },
+          "power_law": {
+            "mae": 10.957408385616075,
+            "median_absolute_percentage_error": 15.085589478773276,
+            "p90_absolute_percentage_error": 37.20288077234331
+          },
+          "nearest_neighbors": {
+            "mae": 12.47247269950298,
+            "median_absolute_percentage_error": 12.99312876136794,
+            "p90_absolute_percentage_error": 36.548282651760985
+          }
+        },
+        "body_volume_cm3": {
+          "median": {
+            "mae": 40.45156212574851,
+            "median_absolute_percentage_error": 57.052434025902734,
+            "p90_absolute_percentage_error": 363.54515050167225
+          },
+          "power_law": {
+            "mae": 8.26263324039241,
+            "median_absolute_percentage_error": 12.409804089619891,
+            "p90_absolute_percentage_error": 29.956711574031363
+          },
+          "nearest_neighbors": {
+            "mae": 10.41995284799975,
+            "median_absolute_percentage_error": 10.970576219933657,
+            "p90_absolute_percentage_error": 28.1744053428
+          }
+        }
+      }
+    },
+    "body_dimensions": {
+      "groups": 18,
+      "folds": [
+        {
+          "fold": 1,
+          "train_rows": 270,
+          "test_rows": 64,
+          "test_rows_with_seen_input_pair": 12,
+          "test_rows_with_seen_package": 0,
+          "test_rows_outside_training_input_range": 0
+        },
+        {
+          "fold": 2,
+          "train_rows": 264,
+          "test_rows": 70,
+          "test_rows_with_seen_input_pair": 32,
+          "test_rows_with_seen_package": 0,
+          "test_rows_outside_training_input_range": 0
+        },
+        {
+          "fold": 3,
+          "train_rows": 271,
+          "test_rows": 63,
+          "test_rows_with_seen_input_pair": 21,
+          "test_rows_with_seen_package": 0,
+          "test_rows_outside_training_input_range": 0
+        },
+        {
+          "fold": 4,
+          "train_rows": 265,
+          "test_rows": 69,
+          "test_rows_with_seen_input_pair": 22,
+          "test_rows_with_seen_package": 0,
+          "test_rows_outside_training_input_range": 0
+        },
+        {
+          "fold": 5,
+          "train_rows": 266,
+          "test_rows": 68,
+          "test_rows_with_seen_input_pair": 13,
+          "test_rows_with_seen_package": 0,
+          "test_rows_outside_training_input_range": 3
+        }
+      ],
+      "pooled_out_of_fold_metrics": {
+        "mass_g": {
+          "median": {
+            "mae": 49.83233532934132,
+            "median_absolute_percentage_error": 67.43119266055045,
+            "p90_absolute_percentage_error": 300.0
+          },
+          "power_law": {
+            "mae": 10.903683811927438,
+            "median_absolute_percentage_error": 14.825517854102516,
+            "p90_absolute_percentage_error": 38.085197089373324
+          },
+          "nearest_neighbors": {
+            "mae": 16.283724569846434,
+            "median_absolute_percentage_error": 19.34336770636244,
+            "p90_absolute_percentage_error": 51.60526227896599
+          }
+        },
+        "body_volume_cm3": {
+          "median": {
+            "mae": 45.95702694610779,
+            "median_absolute_percentage_error": 68.6927950310559,
+            "p90_absolute_percentage_error": 269.59999999999997
+          },
+          "power_law": {
+            "mae": 8.336360236371194,
+            "median_absolute_percentage_error": 12.633846633275606,
+            "p90_absolute_percentage_error": 30.051865932410664
+          },
+          "nearest_neighbors": {
+            "mae": 14.65480184765904,
+            "median_absolute_percentage_error": 18.253239179537083,
+            "p90_absolute_percentage_error": 42.33942154505163
+          }
+        }
+      }
+    }
+  }
+}
